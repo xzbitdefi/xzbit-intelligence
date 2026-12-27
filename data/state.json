@@ -1,68 +1,68 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:07:40.024Z",
+  "updated_at": "2026-12-27T01:41:39.376Z",
   "sources": {
     "cisa": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1867,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
     },
     "fear_greed": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 2,
       "url": "https://api.alternative.me/fng/?limit=2&format=json"
     },
     "defillama": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 426,
       "url": "https://api.llama.fi/v2/chains"
     },
     "dexscreener": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
-      "count": 22,
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
+      "count": 26,
       "url": "https://api.dexscreener.com/token-boosts/latest/v1"
     },
     "market_spot": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 3,
       "url": "https://data-api.binance.vision/api/v3/ticker/24hr"
     },
     "defi_protocols": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 5648,
       "url": "https://api.llama.fi/protocols"
     },
     "dex_volumes": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1773,
       "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
     },
     "stablecoins": {
       "ok": true,
-      "last_attempt": "2026-12-26T22:07:49.664Z",
+      "last_attempt": "2026-12-27T01:41:46.545Z",
       "error": null,
       "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
-      "last_success": "2026-12-26T22:07:49.664Z",
+      "last_success": "2026-12-27T01:41:46.545Z",
       "count": 368
     },
     "futures_BTCUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT",
       "error": "HTTP 451"
@@ -70,7 +70,7 @@
     "oi_BTCUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
       "error": "HTTP 451"
@@ -78,7 +78,7 @@
     "futures_ETHUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=ETHUSDT",
       "error": "HTTP 451"
@@ -86,7 +86,7 @@
     "oi_ETHUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=ETHUSDT",
       "error": "HTTP 451"
@@ -94,7 +94,7 @@
     "futures_SOLUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=SOLUSDT",
       "error": "HTTP 451"
@@ -102,7 +102,7 @@
     "oi_SOLUSDT": {
       "ok": false,
       "last_success": "2026-10-26T05:27:59.909Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=SOLUSDT",
       "error": "HTTP 451"
@@ -116,103 +116,103 @@
     },
     "global_market": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 1,
       "url": "https://api.coinpaprika.com/v1/global"
     },
     "candles_btcusdt": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 72,
       "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1h&limit=72"
     },
     "candles_solusdt": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 72,
       "url": "https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&interval=1h&limit=72"
     },
     "candles_ethusdt": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 72,
       "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=1h&limit=72"
     },
     "meteora_dlmm": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 100,
       "url": "https://dlmm.datapi.meteora.ag/pools?page=1&page_size=100&sort_by=volume_24h:desc"
     },
     "jupiter_price": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 3,
       "url": "https://api.jup.ag/price/v3?ids=So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
     },
     "gecko_solana": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 20,
       "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1"
     },
     "kamino_liquidity": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 256,
       "url": "https://api.kamino.finance/strategies?env=mainnet-beta&status=LIVE"
     },
     "social_bluesky_bitcoin": {
       "ok": false,
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "error": "HTTP 403",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=bitcoin&limit=30&sort=latest"
     },
     "social_bluesky_solana": {
       "ok": false,
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "error": "HTTP 403",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=solana&limit=30&sort=latest"
     },
     "social_bluesky_defi": {
       "ok": false,
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "error": "HTTP 403",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=defi&limit=30&sort=latest"
     },
     "social_mastodon_bitcoin": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 35,
       "url": "https://mastodon.social/api/v1/timelines/tag/bitcoin?limit=35"
     },
     "social_mastodon_defi": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:40.024Z",
-      "last_attempt": "2026-12-26T22:07:40.024Z",
+      "last_success": "2026-12-27T01:41:39.376Z",
+      "last_attempt": "2026-12-27T01:41:39.376Z",
       "count": 35,
       "url": "https://mastodon.social/api/v1/timelines/tag/defi?limit=35"
     },
     "coingecko": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:49.268Z",
-      "last_attempt": "2026-12-26T22:07:49.268Z",
+      "last_success": "2026-12-27T01:41:46.241Z",
+      "last_attempt": "2026-12-27T01:41:46.241Z",
       "count": 5,
       "url": "https://www.coingecko.com/"
     },
     "liquidation_lab": {
       "ok": true,
-      "last_success": "2026-12-26T22:07:49.860Z",
-      "last_attempt": "2026-12-26T22:07:49.860Z",
+      "last_success": "2026-12-27T01:41:46.825Z",
+      "last_attempt": "2026-12-27T01:41:46.825Z",
       "count": 3,
       "error": null,
       "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals"
@@ -221,70 +221,154 @@
   "events": [],
   "metrics": {
     "fear_greed": {
-      "value": 15,
+      "value": 16,
       "label": "Extreme Fear",
       "previous": 15,
-      "observation_time": "2026-12-26T00:00:00.000Z",
+      "observation_time": "2026-12-27T00:00:00.000Z",
       "url": "https://alternative.me/crypto/fear-and-greed-index/"
     },
     "defi": {
-      "total_tvl_usd": 61200110984.155174,
+      "total_tvl_usd": 61168365669.0886,
       "top_chains": [
         {
           "name": "Ethereum",
-          "tvl_usd": 33694399801.194763
+          "tvl_usd": 33682949908.20434
         },
         {
           "name": "Base",
-          "tvl_usd": 4191211956.960813
+          "tvl_usd": 4184692681.6264305
         },
         {
           "name": "Solana",
-          "tvl_usd": 4097358986.364272
+          "tvl_usd": 4083817801.8212667
         },
         {
           "name": "Tron",
-          "tvl_usd": 4019293454.1380835
+          "tvl_usd": 4022109830.9176083
         },
         {
           "name": "BSC",
-          "tvl_usd": 3602990196.9565787
+          "tvl_usd": 3603372606.9240828
         },
         {
           "name": "Hyperliquid L1",
-          "tvl_usd": 2345624845.841904
+          "tvl_usd": 2343556684.2675033
         },
         {
           "name": "Arbitrum",
-          "tvl_usd": 1103408498.4139447
+          "tvl_usd": 1102690744.1697478
         },
         {
           "name": "Robinhood Chain",
-          "tvl_usd": 1015593468.8127788
+          "tvl_usd": 1017333897.1838436
         },
         {
           "name": "Monad",
-          "tvl_usd": 627638782.6534127
+          "tvl_usd": 627766757.6469729
         },
         {
           "name": "Polygon",
-          "tvl_usd": 594967447.4550332
+          "tvl_usd": 594458460.3619769
         },
         {
           "name": "Arc",
-          "tvl_usd": 572394715.0726161
+          "tvl_usd": 571520267.8319023
         },
         {
           "name": "Anubis",
-          "tvl_usd": 462918279.6627555
+          "tvl_usd": 463023963.5747367
         }
       ],
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://defillama.com/chains",
       "note": "Soma dos TVLs reportados por cadeia; não representa fluxo líquido nem necessariamente TVL consolidado sem dupla contagem."
     },
     "dex": {
       "boosted": [
+        {
+          "chain": "solana",
+          "address": "9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/9lgxaedjmguy83e7udaanqwxvfscqau1wevi8clpnlth",
+          "description": "MKI is a fixed-supply Solana token (20,000,000 MKI) with 100% LP burned, Mint & Freeze authorities revoked, and immutable metadata."
+        },
+        {
+          "chain": "robinhood",
+          "address": "0x663aFbB8B84BB0e724F1fB264E0AbdD168681E18",
+          "amount": 10,
+          "url": "https://dexscreener.com/robinhood/0x663afbb8b84bb0e724f1fb264e0abdd168681e18",
+          "description": "The era of Machine Intelligence is upon us. Paired to $ANT (Anthropic). Launched via LONG on Robinhood.\n\nMachine Inu stands for Machine Intelligence (MI).\n\nMINU + Anthrop"
+        },
+        {
+          "chain": "solana",
+          "address": "4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/4eidqpphsqeqhcsorn2zhmu3hvmwzyhdrxfymhjnpuqa",
+          "description": "A pixel revolution. A tribute to Steve Jobs, Susan Kare and Apple's legacy of innovation. \n\nHold $JOBS. Earn tokenized $AAPL."
+        },
+        {
+          "chain": "solana",
+          "address": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/ceoah7ijjrnzk7jva4fsq2lofbbryxnpjdy8dfo9pump",
+          "description": "10M MCAP BEFORE 2027 - YEAR OF THE GOAT - THE 2027 RUNNER FOR THE NEW YEAR"
+        },
+        {
+          "chain": "solana",
+          "address": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/ceoah7ijjrnzk7jva4fsq2lofbbryxnpjdy8dfo9pump",
+          "description": "10M MCAP BEFORE 2027 - YEAR OF THE GOAT - THE 2027 RUNNER FOR THE NEW YEAR"
+        },
+        {
+          "chain": "solana",
+          "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+          "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. 🪙 Built & controlled by Agentic AI."
+        },
+        {
+          "chain": "solana",
+          "address": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc",
+          "amount": 10,
+          "url": "https://dexscreener.com/solana/2crkqyabuyyttkbryroqbs1bvhdikybbsgjbcndc7pwc",
+          "description": "AXQ is a community-driven token on Solana designed for fair distribution and long-term alignment. With controlled release and transparent mechanics, it prioritizes gradua"
+        },
+        {
+          "chain": "solana",
+          "address": "memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y",
+          "amount": 30,
+          "url": "https://dexscreener.com/solana/memecffgpfm2eeumqmlmzyqmnub4stchkq8gkxrus8y",
+          "description": "Every single memecoin belongs to the same ecosystem.\n\nEvery coin can be paired with it. Every community can participate.\n\n/25% of fee's buys and burns.\n/25% of fee's adds"
+        },
+        {
+          "chain": "solana",
+          "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+          "amount": 100,
+          "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+          "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
+        },
+        {
+          "chain": "solana",
+          "address": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
+          "amount": 100,
+          "url": "https://dexscreener.com/solana/77jminvuizhazeceupgqbicmg1u7swxg5jdpudqipump",
+          "description": "bro i've been pointing at this for 3 hours and my arm is numb. just buy 1 sol worth 👆 $1SOL"
+        },
+        {
+          "chain": "robinhood",
+          "address": "0x844A972C9C7C466Bc0FCEc081c3dd81c1aee5498",
+          "amount": 30,
+          "url": "https://dexscreener.com/robinhood/0x844a972c9c7c466bc0fcec081c3dd81c1aee5498",
+          "description": "Fred the Raccoon ($FRED) honors the beloved rescued raccoon who lived at Mark Longo's sanctuary alongside Peanut the Squirrel. Launched on Pons, Fred is a community meme "
+        },
+        {
+          "chain": "robinhood",
+          "address": "0x5367c3673056de82C157508450b665ba0e7D3586",
+          "amount": 10,
+          "url": "https://dexscreener.com/robinhood/0x5367c3673056de82c157508450b665ba0e7d3586",
+          "description": "The machines learned to bark\nArtificial Doge ($AD) — first dog through the door. An AI-enhanced Doge that does not sleep, does not blink, does not sell."
+        },
         {
           "chain": "solana",
           "address": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump",
@@ -305,127 +389,43 @@
           "amount": 10,
           "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
           "description": "Three is a marketplace and runtime for 3D AI agents — autonomous characters that users can discover, deploy, and pay to interact with. Each agent lives in a fully rendere"
-        },
-        {
-          "chain": "solana",
-          "address": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump",
-          "amount": 30,
-          "url": "https://dexscreener.com/solana/mamzzmvrpyxds9nzpacuv4f4vdakmixfw8fu7z6pump",
-          "description": "Dogs barked. Cats meowed. Frogs croaked. Buno didn't take his hands out of his pockets. Now it's time for the bunny. It's all good!"
-        },
-        {
-          "chain": "solana",
-          "address": "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/8ymlnyuvyvdygzp1xiz3jvgdivkxbgk1ufazk8hgpump",
-          "description": "EVISA is the internet's grumpiest approval office 🟥 A joke \"visa office\" run by the Grumpy Stamp, with its own meme coin on Solana.\n\nNot just a coin: our website has a f"
-        },
-        {
-          "chain": "solana",
-          "address": "DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump",
-          "amount": 30,
-          "url": "https://dexscreener.com/solana/dkfj4aomafxjtxf26vesrxj6zlctmwsbyya7phkypump",
-          "description": "⚔️ 🐸 Behold… Baby $KEKIUS Maximus has entered the arena.\nBorn under the banner of pure kek, son of the legendary Kekius Maximus himself.\nStill in diapers. Already swingi"
-        },
-        {
-          "chain": "solana",
-          "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-          "amount": 30,
-          "url": "https://dexscreener.com/solana/7jfeetqdvatg3wq561gkrj5fvw1acrhj1vzeoe1dpump",
-          "description": "Small paws. Big rewards. 🐾 Hold $BABYZOGE. Earn $ZEC. Privacy meets meme power."
-        },
-        {
-          "chain": "solana",
-          "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/rvdrpebkga5vae6hldaomwkw7nywkp5fl2ip5hs3g13",
-          "description": "Ultron is an AI designed to protect humanity that decides humanity itself is the problem.\nPaired with Open AI. Launched on Stonk."
-        },
-        {
-          "chain": "solana",
-          "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-          "amount": 30,
-          "url": "https://dexscreener.com/solana/epftb2xcgimyglykz9vymypwz2ahewaggqsbwjpypump",
-          "description": "Gaming for people | Create and Remix any game without coding"
-        },
-        {
-          "chain": "solana",
-          "address": "9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump",
-          "amount": 50,
-          "url": "https://dexscreener.com/solana/9zl51u7f4que5npqvdsvmfklfvykthvutfgfkbnepump",
-          "description": "Punchlist Possum is a creator-run Solana meme coin for everyone who has heard “one last thing” at 4:59. The 4:59 Club shares jobsite stories and a free meme maker. No wal"
-        },
-        {
-          "chain": "solana",
-          "address": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/dktpwb7sq8nwsnzet8mwbbqw8sbgtmbr7wwesjf3pump",
-          "description": "I AM RYOSHI.\n\nby the $SHIB founding team."
-        },
-        {
-          "chain": "solana",
-          "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
-          "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel uncertain, we choose to trust in Him. He is the lig"
-        },
-        {
-          "chain": "solana",
-          "address": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
-          "amount": 30,
-          "url": "https://dexscreener.com/solana/6uhpre8unspxebpu1n5rypeztcpjnxrms7pavow9pump",
-          "description": "Litterbook is the social app for cats: cat pages, clips, stories and memes that always credit the original cat, plus Cat Markets, where you follow cat tokens and trade So"
-        },
-        {
-          "chain": "solana",
-          "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/e34jn7hca9hmxicogdf2pp46txkjhrzqpdtzyjfyuzv1",
-          "description": "2027"
-        },
-        {
-          "chain": "solana",
-          "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-          "amount": 10,
-          "url": "https://dexscreener.com/solana/aqqrs3ujmhs7ktolo46hzazvg9p3ocoz41nenqfbory",
-          "description": "PIE is the native token of the Alpie ecosystem, built by 169Pi.\n\n169Pi is an AI company building the full stack: its own reasoning and multimodal models, the API that ser"
         }
       ],
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://docs.dexscreener.com/api/reference",
       "note": "Boosts são promoções pagas; não são evidência de tendência, investimento ou oportunidade."
     },
     "market": {
       "tickers": {
         "BTCUSDT": {
-          "price": 49392.46,
-          "change24h": -1.496,
-          "volume_quote_24h": 783900058.9026282,
-          "high24h": 50214.14,
+          "price": 49289.85,
+          "change24h": -1.541,
+          "volume_quote_24h": 703400616.958926,
+          "high24h": 50143.45,
           "low24h": 48688
         },
         "ETHUSDT": {
-          "price": 1579.3,
-          "change24h": -1.232,
-          "volume_quote_24h": 340570780.111309,
-          "high24h": 1604.9,
+          "price": 1580.32,
+          "change24h": -0.816,
+          "volume_quote_24h": 293002540.028965,
+          "high24h": 1593.53,
           "low24h": 1552.07
         },
         "SOLUSDT": {
-          "price": 60.09,
-          "change24h": -2.483,
-          "volume_quote_24h": 110481915.55201,
-          "high24h": 61.87,
+          "price": 59.82,
+          "change24h": -2.716,
+          "volume_quote_24h": 96546256.4892,
+          "high24h": 61.51,
           "low24h": 59.56
         },
         "HYPEUSDT": {
-          "price": 69.52,
-          "change24h": -1.15712,
+          "price": 69.21,
+          "change24h": -1.18252,
           "source": "CoinGecko · preço agregado",
-          "observation_time": "2026-12-26T22:07:49.268Z"
+          "observation_time": "2026-12-27T01:41:46.241Z"
         }
       },
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://data-api.binance.vision/api/v3/ticker/24hr",
       "note": "Preços spot Binance USDT; não representam o mercado global nem contratos futuros"
     },
@@ -435,9 +435,9 @@
           "name": "Binance CEX",
           "slug": "binance-cex",
           "category": "CEX",
-          "tvl": 99811457481.17676,
-          "change_1d": -0.3033188967051075,
-          "change_7d": 1.7299956446940428,
+          "tvl": 99894570900.21252,
+          "change_1d": -0.5182233668016352,
+          "change_7d": 1.5129190809295636,
           "chains": [
             "Ethereum",
             "Bitcoin",
@@ -449,9 +449,9 @@
           "name": "OKX",
           "slug": "okx",
           "category": "CEX",
-          "tvl": 25059790945.77105,
-          "change_1d": -0.2995986075348469,
-          "change_7d": 0.7102785846287532,
+          "tvl": 25060767384.85446,
+          "change_1d": -0.5511324452533728,
+          "change_7d": 0.6354179463047274,
           "chains": [
             "Ethereum",
             "Bitcoin",
@@ -463,9 +463,9 @@
           "name": "Lido Liquid Staking",
           "slug": "lido-liquid-staking",
           "category": "Liquid Staking",
-          "tvl": 15173891636.402082,
-          "change_1d": 0.18182809726773996,
-          "change_7d": 1.9086946979594615,
+          "tvl": 15190753020.432995,
+          "change_1d": -0.5617006411746672,
+          "change_7d": 0.9902932199116208,
           "chains": [
             "Ethereum",
             "Solana",
@@ -477,9 +477,9 @@
           "name": "Aave V3",
           "slug": "aave-v3",
           "category": "Lending",
-          "tvl": 12981664737.05371,
-          "change_1d": -0.07704031261226874,
-          "change_7d": 1.9139023461543445,
+          "tvl": 12975010915.280577,
+          "change_1d": -0.8025938177490985,
+          "change_7d": 1.8427352269175543,
           "chains": [
             "Ethereum",
             "Base",
@@ -491,9 +491,9 @@
           "name": "Bybit",
           "slug": "bybit",
           "category": "CEX",
-          "tvl": 12663596191.38491,
-          "change_1d": -0.3235066086387661,
-          "change_7d": 0.7503517690555128,
+          "tvl": 12669513563.453661,
+          "change_1d": -0.6360697250242708,
+          "change_7d": 0.49212717505591286,
           "chains": [
             "Ethereum",
             "Bitcoin",
@@ -505,9 +505,9 @@
           "name": "Robinhood",
           "slug": "robinhood",
           "category": "CEX",
-          "tvl": 10325968306.45109,
-          "change_1d": -0.3659639985859542,
-          "change_7d": 3.211570581110763,
+          "tvl": 10335567909.538977,
+          "change_1d": -1.3997412153516962,
+          "change_7d": 2.837818075561785,
           "chains": [
             "Bitcoin",
             "Ethereum",
@@ -519,9 +519,9 @@
           "name": "Bitfinex",
           "slug": "bitfinex",
           "category": "CEX",
-          "tvl": 9920909178.035448,
-          "change_1d": 0.19957976819810597,
-          "change_7d": 3.039635618935449,
+          "tvl": 9898858998.143068,
+          "change_1d": -0.9497985516069463,
+          "change_7d": 2.683517785023696,
           "chains": [
             "Bitcoin",
             "Ethereum",
@@ -533,9 +533,9 @@
           "name": "Morpho Blue",
           "slug": "morpho-blue",
           "category": "Lending",
-          "tvl": 8810319192.52983,
-          "change_1d": 0.11522150313993507,
-          "change_7d": 2.0716482425163605,
+          "tvl": 8805805010.87119,
+          "change_1d": -0.575385465273996,
+          "change_7d": 2.4282143462015284,
           "chains": [
             "Ethereum",
             "Base",
@@ -547,9 +547,9 @@
           "name": "SSV Network",
           "slug": "ssv-network",
           "category": "Staking Pool",
-          "tvl": 8449230318.354642,
-          "change_1d": 0.4379755733081083,
-          "change_7d": 2.1155992764673783,
+          "tvl": 8453052176.745805,
+          "change_1d": 0.12993457889459137,
+          "change_7d": 2.8650580367155527,
           "chains": [
             "Ethereum"
           ]
@@ -558,9 +558,9 @@
           "name": "LayerZero V2",
           "slug": "layerzero-v2",
           "category": "Bridge",
-          "tvl": 7101215697.090389,
-          "change_1d": -0.044832611151107926,
-          "change_7d": 1.4677413257519163,
+          "tvl": 7103298336.814897,
+          "change_1d": -0.20856758773261674,
+          "change_7d": 1.354819950073562,
           "chains": [
             "Ethereum",
             "Arbitrum",
@@ -572,9 +572,9 @@
           "name": "Binance staked ETH",
           "slug": "binance-staked-eth",
           "category": "Liquid Staking",
-          "tvl": 6139522082.826261,
-          "change_1d": 0.09914109185098141,
-          "change_7d": 2.140146975219352,
+          "tvl": 6152091226.539635,
+          "change_1d": -0.4330253778287698,
+          "change_7d": 1.308459266984059,
           "chains": [
             "Ethereum",
             "Binance"
@@ -584,9 +584,9 @@
           "name": "WBTC",
           "slug": "wbtc",
           "category": "Bridge",
-          "tvl": 5807191609.09106,
-          "change_1d": -0.3287192228936675,
-          "change_7d": 4.890391776056077,
+          "tvl": 5808142838.639357,
+          "change_1d": -0.9781008118210224,
+          "change_7d": 4.642894262071451,
           "chains": [
             "Bitcoin"
           ]
@@ -595,9 +595,9 @@
           "name": "Coinbase Bridge",
           "slug": "coinbase-bridge",
           "category": "Bridge",
-          "tvl": 5454423619.173298,
-          "change_1d": -0.3276082975808947,
-          "change_7d": 194.03630739439188,
+          "tvl": 5457706315.410244,
+          "change_1d": -0.9766055364554944,
+          "change_7d": 6.374462787094302,
           "chains": [
             "Bitcoin",
             "Ripple",
@@ -609,9 +609,9 @@
           "name": "Hyperliquid Bridge",
           "slug": "hyperliquid-bridge",
           "category": "Bridge",
-          "tvl": 5453825487.698625,
-          "change_1d": -0.46512578849493025,
-          "change_7d": -0.3767648244739803,
+          "tvl": 5450706023.489267,
+          "change_1d": -0.5425837930498432,
+          "change_7d": -0.46859574675151805,
           "chains": [
             "Hyperliquid L1",
             "Arbitrum"
@@ -621,64 +621,64 @@
           "name": "Ethena USDe",
           "slug": "ethena-usde",
           "category": "Basis Trading",
-          "tvl": 5069679303.388913,
-          "change_1d": 0.08118227724622784,
-          "change_7d": 6.350886023926577,
+          "tvl": 5071216212.008133,
+          "change_1d": 0.044523962825920194,
+          "change_7d": 6.357251677335299,
           "chains": [
             "Ethereum"
           ]
         }
       ],
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://defillama.com/protocols"
     },
     "dex_volume": {
-      "total24h": 5916684754.03,
-      "total48hto24h": 6453490202.459998,
-      "change_1d": -8.32,
+      "total24h": 5243894265.859999,
+      "total48hto24h": 5916650031.33,
+      "change_1d": -11.37,
       "top": [
         {
           "name": "Uniswap V4",
           "total24h": 772440322,
-          "change_1d": 16.01
+          "change_1d": 12.68
         },
         {
           "name": "Kalshi",
           "total24h": 706422381,
-          "change_1d": 19.86
+          "change_1d": 0
         },
         {
           "name": "Aero Slipstream",
           "total24h": 595739940,
-          "change_1d": -33.37
+          "change_1d": -15.81
         },
         {
           "name": "Uniswap V3",
           "total24h": 325039043,
-          "change_1d": -49
+          "change_1d": -38.73
         },
         {
           "name": "PancakeSwap AMM V3",
           "total24h": 237629434,
-          "change_1d": -21.13
+          "change_1d": 0
         },
         {
           "name": "Metric V1",
           "total24h": 230986222,
-          "change_1d": -28.93
+          "change_1d": -30.11
         },
         {
           "name": "PumpSwap",
           "total24h": 229470383,
-          "change_1d": 34.69
+          "change_1d": 0
         },
         {
           "name": "NEAR Intents",
           "total24h": 204378580,
-          "change_1d": 88.6
+          "change_1d": 0
         }
       ],
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://defillama.com/dexs"
     },
     "yield_pools": {
@@ -1988,38 +1988,14 @@
       "note": "Triagem por ativo/protocolo e TVL, não auditoria nem recomendação. API gratuita pode encerrar em 13/11/2026."
     },
     "global_market": {
-      "market_cap_usd": 1879480073030,
-      "volume_24h_usd": 40993207830,
-      "btc_dominance_pct": 52.69,
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "market_cap_usd": 1881238949475,
+      "volume_24h_usd": 36791403623,
+      "btc_dominance_pct": 52.7,
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://api.coinpaprika.com/v1/global"
     },
     "candles": {
       "BTCUSDT": [
-        {
-          "time": "2026-12-23T23:00:00.000Z",
-          "open": 47067.6,
-          "high": 47150.54,
-          "low": 46930.7,
-          "close": 47067.71,
-          "volume": 652.13285
-        },
-        {
-          "time": "2026-12-24T00:00:00.000Z",
-          "open": 47067.7,
-          "high": 47168.45,
-          "low": 46889.68,
-          "close": 47024.43,
-          "volume": 684.78641
-        },
-        {
-          "time": "2026-12-24T01:00:00.000Z",
-          "open": 47024.43,
-          "high": 47241.61,
-          "low": 46910.82,
-          "close": 47113.61,
-          "volume": 520.8751
-        },
         {
           "time": "2026-12-24T02:00:00.000Z",
           "open": 47113.6,
@@ -2568,36 +2544,36 @@
           "time": "2026-12-26T22:00:00.000Z",
           "open": 49222.97,
           "high": 49427.75,
-          "low": 49215.86,
-          "close": 49392.46,
-          "volume": 39.25733
+          "low": 48966.67,
+          "close": 49263.19,
+          "volume": 310.00439
+        },
+        {
+          "time": "2026-12-26T23:00:00.000Z",
+          "open": 49263.18,
+          "high": 49361.91,
+          "low": 49241.3,
+          "close": 49345.75,
+          "volume": 269.3438
+        },
+        {
+          "time": "2026-12-27T00:00:00.000Z",
+          "open": 49346.4,
+          "high": 49471.62,
+          "low": 49235.08,
+          "close": 49239.95,
+          "volume": 287.10946
+        },
+        {
+          "time": "2026-12-27T01:00:00.000Z",
+          "open": 49239.95,
+          "high": 49351.63,
+          "low": 49166.66,
+          "close": 49289.84,
+          "volume": 196.4643
         }
       ],
       "SOLUSDT": [
-        {
-          "time": "2026-12-23T23:00:00.000Z",
-          "open": 58.94,
-          "high": 59.3,
-          "low": 58.75,
-          "close": 59.24,
-          "volume": 91109.091
-        },
-        {
-          "time": "2026-12-24T00:00:00.000Z",
-          "open": 59.23,
-          "high": 59.37,
-          "low": 58.88,
-          "close": 58.95,
-          "volume": 139142.767
-        },
-        {
-          "time": "2026-12-24T01:00:00.000Z",
-          "open": 58.94,
-          "high": 59.2,
-          "low": 58.81,
-          "close": 59.1,
-          "volume": 90447.619
-        },
         {
           "time": "2026-12-24T02:00:00.000Z",
           "open": 59.1,
@@ -3146,36 +3122,36 @@
           "time": "2026-12-26T22:00:00.000Z",
           "open": 59.95,
           "high": 60.15,
-          "low": 59.95,
-          "close": 60.08,
-          "volume": 6145.21
+          "low": 59.69,
+          "close": 59.98,
+          "volume": 32294.758
+        },
+        {
+          "time": "2026-12-26T23:00:00.000Z",
+          "open": 59.97,
+          "high": 60.09,
+          "low": 59.91,
+          "close": 59.98,
+          "volume": 20331.765
+        },
+        {
+          "time": "2026-12-27T00:00:00.000Z",
+          "open": 59.97,
+          "high": 60.13,
+          "low": 59.73,
+          "close": 59.74,
+          "volume": 55863.912
+        },
+        {
+          "time": "2026-12-27T01:00:00.000Z",
+          "open": 59.74,
+          "high": 59.92,
+          "low": 59.65,
+          "close": 59.83,
+          "volume": 45953.036
         }
       ],
       "ETHUSDT": [
-        {
-          "time": "2026-12-23T23:00:00.000Z",
-          "open": 1519.72,
-          "high": 1526.86,
-          "low": 1515.16,
-          "close": 1526.26,
-          "volume": 7693.0936
-        },
-        {
-          "time": "2026-12-24T00:00:00.000Z",
-          "open": 1526.26,
-          "high": 1534,
-          "low": 1522.86,
-          "close": 1525.57,
-          "volume": 8741.4443
-        },
-        {
-          "time": "2026-12-24T01:00:00.000Z",
-          "open": 1525.57,
-          "high": 1533.51,
-          "low": 1521.53,
-          "close": 1531.26,
-          "volume": 8639.3825
-        },
         {
           "time": "2026-12-24T02:00:00.000Z",
           "open": 1531.25,
@@ -3724,40 +3700,49 @@
           "time": "2026-12-26T22:00:00.000Z",
           "open": 1573.69,
           "high": 1580.94,
-          "low": 1573.51,
-          "close": 1579.3,
-          "volume": 843.7671
+          "low": 1567.32,
+          "close": 1576.32,
+          "volume": 4415.5429
+        },
+        {
+          "time": "2026-12-26T23:00:00.000Z",
+          "open": 1576.31,
+          "high": 1579.95,
+          "low": 1574.62,
+          "close": 1579.52,
+          "volume": 3591.8677
+        },
+        {
+          "time": "2026-12-27T00:00:00.000Z",
+          "open": 1579.51,
+          "high": 1583.2,
+          "low": 1577.09,
+          "close": 1577.3,
+          "volume": 4607.7187
+        },
+        {
+          "time": "2026-12-27T01:00:00.000Z",
+          "open": 1577.31,
+          "high": 1582.07,
+          "low": 1576.19,
+          "close": 1580.33,
+          "volume": 2755.2612
         }
       ]
     },
     "meteora": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "pools": [
         {
           "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
           "name": "SOL-USDC",
           "token_x": "SOL",
           "token_y": "USDC",
-          "tvl_usd": 142090.29175432748,
+          "tvl_usd": 133513.33207107222,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 486.29859645701305,
-          "apr": 0.4857400266793852,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 2308723.771432831,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 36.66603687361161,
-          "apr": 0.08561747380840178,
+          "apy": 698.1632270474423,
+          "apr": 0.5707025940596873,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "So11111111111111111111111111111111111111112",
@@ -3768,26 +3753,26 @@
           "name": "WhiteWhale-SOL",
           "token_x": "WhiteWhale",
           "token_y": "SOL",
-          "tvl_usd": 0.000049589353298202,
+          "tvl_usd": 0.000049462341244692,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 511911106.4677058,
+          "apr": 513225619.2709997,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+          "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
           "name": "SOL-USDC",
           "token_x": "SOL",
           "token_y": "USDC",
-          "tvl_usd": 1981935.814458497,
+          "tvl_usd": 2302974.1700860094,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 36.951705247070365,
-          "apr": 0.08619004317829904,
+          "apy": 26.36754480612522,
+          "apr": 0.06413685943618805,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "So11111111111111111111111111111111111111112",
@@ -3798,104 +3783,104 @@
           "name": "cbBTC-USDC",
           "token_x": "cbBTC",
           "token_y": "USDC",
-          "tvl_usd": 1251510.982163387,
+          "tvl_usd": 1250378.0786050165,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 22.252912046296668,
-          "apr": 0.05506221189347035,
+          "apy": 20.796032355085337,
+          "apr": 0.05177593451779822,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
-          "name": "SOL-HYPE",
+          "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+          "name": "SOL-USDC",
           "token_x": "SOL",
-          "token_y": "HYPE",
-          "tvl_usd": 499488.57437054865,
+          "token_y": "USDC",
+          "tvl_usd": 2176233.2159118555,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 53.69642626736633,
-          "apr": 0.11782530828903984,
+          "apy": 25.213983633656145,
+          "apr": 0.06162280283496516,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g"
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
           "name": "cbBTC-SOL",
           "token_x": "cbBTC",
           "token_y": "SOL",
-          "tvl_usd": 417050.34250884986,
+          "tvl_usd": 415796.8992499381,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 40.020550871052784,
-          "apr": 0.09226692819954713,
+          "apy": 39.37907732340618,
+          "apr": 0.0910077458823208,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
+          "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+          "name": "SOL-HYPE",
+          "token_x": "SOL",
+          "token_y": "HYPE",
+          "tvl_usd": 495768.1116271417,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 40.41088718460464,
+          "apr": 0.09303032766308442,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g"
+        },
+        {
           "address": "GeUkx21Vc6yg63YZ1BdXY95ZATm9LeBYCgSN1uJ3o18S",
           "name": "MUSK-USDC",
           "token_x": "MUSK",
           "token_y": "USDC",
-          "tvl_usd": 90837.61703001376,
+          "tvl_usd": 90854.38824217484,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 57.20335406756567,
-          "apr": 0.12401382817596968,
+          "apy": 56.76406419545565,
+          "apr": 0.12324621820012518,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
-          "name": "WBTC-SOL",
-          "token_x": "WBTC",
-          "token_y": "SOL",
-          "tvl_usd": 320205.54895286687,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 31.013449130405203,
-          "apr": 0.07403555637694371,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
           "address": "BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV",
           "name": "XMR-SOL",
           "token_x": "XMR",
           "token_y": "SOL",
-          "tvl_usd": 38393.62753506623,
+          "tvl_usd": 38043.419289652105,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 15555.24818266636,
-          "apr": 1.3941192245138363,
+          "apy": 20110.447732944405,
+          "apr": 1.4650903434441,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ",
-          "name": "ZEC-SOL",
-          "token_x": "ZEC",
+          "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+          "name": "WBTC-SOL",
+          "token_x": "WBTC",
           "token_y": "SOL",
-          "tvl_usd": 347530.78209412354,
+          "tvl_usd": 318987.9225431539,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 85.81304240617955,
-          "apr": 0.169889583049585,
+          "apy": 29.288410635697517,
+          "apr": 0.07040160981089397,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+          "token_x_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -3903,29 +3888,59 @@
           "name": "HYPE-BP",
           "token_x": "HYPE",
           "token_y": "BP",
-          "tvl_usd": 2061.0901392896644,
+          "tvl_usd": 1972.8034901929432,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 170.6488549302274,
+          "apr": 178.27817519371462,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
           "token_y_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
         },
         {
+          "address": "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ",
+          "name": "ZEC-SOL",
+          "token_x": "ZEC",
+          "token_y": "SOL",
+          "tvl_usd": 346084.6120753536,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 75.84549739514415,
+          "apr": 0.1547595107106764,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
           "address": "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB",
           "name": "HYPE-USDC",
           "token_x": "HYPE",
           "token_y": "USDC",
-          "tvl_usd": 1353795.6095165247,
+          "tvl_usd": 1340680.350498762,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 33.00684044761404,
-          "apr": 0.07817584903015873,
+          "apy": 28.876015066269662,
+          "apr": 0.06952570111918183,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+          "name": "TRUMP-USDC",
+          "token_x": "TRUMP",
+          "token_y": "USDC",
+          "tvl_usd": 3169456.0117351688,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 4.982191724842644,
+          "apr": 0.013321585097709985,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
@@ -3933,11 +3948,11 @@
           "name": "TAPP-SOL",
           "token_x": "TAPP",
           "token_y": "SOL",
-          "tvl_usd": 85530.34375832551,
+          "tvl_usd": 68051.43906315186,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 13.527260661401828,
+          "apr": 15.990464623701866,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
@@ -3948,41 +3963,41 @@
           "name": "HYPE-SOL",
           "token_x": "HYPE",
           "token_y": "SOL",
-          "tvl_usd": 1865557.0415801944,
+          "tvl_usd": 1842621.533716648,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 17.519462029399623,
-          "apr": 0.04423821184852373,
+          "apy": 15.97597181285657,
+          "apr": 0.04061450411957868,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-          "name": "TRUMP-USDC",
-          "token_x": "TRUMP",
-          "token_y": "USDC",
-          "tvl_usd": 3149375.7419613143,
+          "address": "JCLQiP7t1uxHiZHPotpUoVvPFFE48UxpkXHsVJJJvUrJ",
+          "name": "CTM-SOL",
+          "token_x": "CTM",
+          "token_y": "SOL",
+          "tvl_usd": 1992435.4286476544,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 4.761217841094645,
-          "apr": 0.012744225334002443,
+          "apy": 0.6566004622455379,
+          "apr": 0.0017930413653849343,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          "token_x_mint": "C8fU5GdfAt5mnw2RK7HE6XJGFNxHpaskZMkXxdm88888",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
           "address": "GukiWrNgWFWiHSy3gqtc3TihKAw2FQczwjoHXruqGMpC",
           "name": "OPENAI-SOL",
           "token_x": "OPENAI",
           "token_y": "SOL",
-          "tvl_usd": 64796.41592425473,
+          "tvl_usd": 62041.65495062599,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 8229.17773313105,
-          "apr": 1.218972332860753,
+          "apy": 6338.83702452671,
+          "apr": 1.1476126656937196,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
@@ -3993,74 +4008,14 @@
           "name": "ANT-USDC",
           "token_x": "ANT",
           "token_y": "USDC",
-          "tvl_usd": 69324.45373240502,
+          "tvl_usd": 69215.35633508884,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 78.45595145706771,
-          "apr": 0.15880311339432773,
+          "apy": 75.70318726720026,
+          "apr": 0.15453735442915337,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "JCLQiP7t1uxHiZHPotpUoVvPFFE48UxpkXHsVJJJvUrJ",
-          "name": "CTM-SOL",
-          "token_x": "CTM",
-          "token_y": "SOL",
-          "tvl_usd": 2001603.4546975333,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 0.6425177656400827,
-          "apr": 0.0017547069551307852,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "C8fU5GdfAt5mnw2RK7HE6XJGFNxHpaskZMkXxdm88888",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "DLZhgwhLVCQWucBVSmY7QwKgcDCQaVvNwQ3DnAoatYzy",
-          "name": "CARDS-SOL",
-          "token_x": "CARDS",
-          "token_y": "SOL",
-          "tvl_usd": 321391.029480426,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 118.09232942205306,
-          "apr": 0.213858026551153,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF",
-          "name": "SPCX-SOL",
-          "token_x": "SPCX",
-          "token_y": "SOL",
-          "tvl_usd": 146017.26592714945,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 133.42395377131845,
-          "apr": 0.23251267554093152,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "81MPQqJY58rgT83sy99MkRHs2g3dyy6uWKHD24twV62F",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 40425.267235566585,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 40.40339890239224,
-          "apr": 0.09301570239140368,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
@@ -4068,11 +4023,11 @@
           "name": "PUMP-SOL",
           "token_x": "PUMP",
           "token_y": "SOL",
-          "tvl_usd": 497239.6647916755,
+          "tvl_usd": 495028.3563914276,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 28.1210665392752,
-          "apr": 0.06791495951242997,
+          "apy": 27.017638668182276,
+          "apr": 0.06554360139003373,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
@@ -4083,74 +4038,89 @@
           "name": "SKYNET-SOL",
           "token_x": "SKYNET",
           "token_y": "SOL",
-          "tvl_usd": 69151.69346820944,
+          "tvl_usd": 67817.4995268003,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 58886.23202168789,
-          "apr": 1.7632802624216668,
+          "apy": 49266.11949003772,
+          "apr": 1.7136542703598407,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-          "name": "STONK-SOL",
-          "token_x": "STONK",
-          "token_y": "SOL",
-          "tvl_usd": 392862.90808240866,
+          "address": "81MPQqJY58rgT83sy99MkRHs2g3dyy6uWKHD24twV62F",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 40323.89309009661,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 87.93624962689304,
-          "apr": 0.17300773849260712,
+          "apy": 35.57961895384163,
+          "apr": 0.08342899511319836,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "DipYbVbV6218HdTEvHJ8WnXgnbLUPbBqVskqckZuByov",
           "name": "TAPP-STONK",
           "token_x": "TAPP",
           "token_y": "STONK",
-          "tvl_usd": 2.16546828779e-7,
+          "tvl_usd": 2.16319823878e-7,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 1506381702293.035,
+          "apr": 1507962491436.937,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
           "token_y_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
         },
         {
-          "address": "J8a3ZKcDZA8HSinuCyjJggU8hnDgwkZKmwH8qDZ9nUcY",
-          "name": "JTO-SOL",
-          "token_x": "JTO",
+          "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+          "name": "STONK-SOL",
+          "token_x": "STONK",
           "token_y": "SOL",
-          "tvl_usd": 24740.654349805925,
+          "tvl_usd": 387193.00947467383,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 5750467.728850334,
-          "apr": 3.0481746661649622,
+          "apy": 77.14433292531989,
+          "apr": 0.1567788394613027,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "token_x_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD",
-          "name": "ANT-SOL",
-          "token_x": "ANT",
-          "token_y": "SOL",
-          "tvl_usd": 428576.7752775899,
+          "address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+          "name": "STRK-USDC",
+          "token_x": "STRK",
+          "token_y": "USDC",
+          "tvl_usd": 265254.54552856163,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 42.041472998712926,
-          "apr": 0.09619662076146782,
+          "apy": 112.94782468146356,
+          "apr": 0.2073041663016883,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+          "token_x_mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "DLZhgwhLVCQWucBVSmY7QwKgcDCQaVvNwQ3DnAoatYzy",
+          "name": "CARDS-SOL",
+          "token_x": "CARDS",
+          "token_y": "SOL",
+          "tvl_usd": 320384.994777026,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 85.4838723565989,
+          "apr": 0.16940298276616383,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4158,74 +4128,14 @@
           "name": "ZEC-USDC",
           "token_x": "ZEC",
           "token_y": "USDC",
-          "tvl_usd": 316373.9010932711,
+          "tvl_usd": 318037.9943934839,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 86.32940922326424,
-          "apr": 0.1706511802997205,
+          "apy": 81.07668537501922,
+          "apr": 0.16280373275401797,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
-          "name": "STRK-USDC",
-          "token_x": "STRK",
-          "token_y": "USDC",
-          "tvl_usd": 262937.7608336497,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 107.2244221129972,
-          "apr": 0.1998246399732494,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "VFZ7Wa6WBBttbHe5aKMGMfsbceB9hJkiMx366MR1ND1",
-          "name": "SOLC-SOL",
-          "token_x": "SOLC",
-          "token_y": "SOL",
-          "tvl_usd": 10587.143860675016,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 2049429866395.8904,
-          "apr": 6.7212859004438545,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
-          "name": "JUP-SOL",
-          "token_x": "JUP",
-          "token_y": "SOL",
-          "tvl_usd": 1371728.6628606862,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 9.32241572615382,
-          "apr": 0.024422508543037662,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "HcCbiQqc55uHtP2MJu7BYdVPi9s4j45R4zXcwRmJgCXX",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 6393.1861440442735,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 326.9846121207023,
-          "apr": 0.3984843912002693,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
@@ -4233,71 +4143,101 @@
           "name": "INFR-SOL",
           "token_x": "INFR",
           "token_y": "SOL",
-          "tvl_usd": 14128.462606982115,
+          "tvl_usd": 9771.70151042476,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 64.11076544436233,
+          "apr": 98.21877059824688,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 1261791.6707957734,
+          "address": "XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD",
+          "name": "ANT-SOL",
+          "token_x": "ANT",
+          "token_y": "SOL",
+          "tvl_usd": 425360.7504907779,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 13.503913803054024,
-          "apr": 0.03470934646048564,
+          "apy": 34.30922383209942,
+          "apr": 0.08084762189040556,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          "token_x_mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
           "address": "8VBDedJa1zhERcK6keD14tfQDmVKk9VxkxXBqxbQmVsY",
           "name": "LIT-BP",
           "token_x": "LIT",
           "token_y": "BP",
-          "tvl_usd": 1655.996899237914,
+          "tvl_usd": 1621.102020692208,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 98.60799894630586,
+          "apr": 100.69003714276066,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "EicWvteVi2fWepEzS3FYWsnuPoP6caZfjnKqNvydLjCH",
           "token_y_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
         },
         {
-          "address": "2J9ojyfcVcfzhaA1TPwojoCmrghsUk7aNURMe11TTdfv",
-          "name": "JELLYT-SOL",
-          "token_x": "JELLYT",
+          "address": "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF",
+          "name": "SPCX-SOL",
+          "token_x": "SPCX",
           "token_y": "SOL",
-          "tvl_usd": 13176.971993822865,
+          "tvl_usd": 138047.74174498714,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 18446744073709552000,
-          "apr": 42.52423336466154,
+          "apy": 76.48886869713019,
+          "apr": 0.15576162685434167,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+          "token_x_mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
           "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "VFZ7Wa6WBBttbHe5aKMGMfsbceB9hJkiMx366MR1ND1",
+          "name": "SOLC-SOL",
+          "token_x": "SOLC",
+          "token_y": "SOL",
+          "tvl_usd": 10497.42490768978,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 14408263765.980349,
+          "apr": 5.281571940943289,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "HcCbiQqc55uHtP2MJu7BYdVPi9s4j45R4zXcwRmJgCXX",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 6396.068173212858,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 287.5739096788532,
+          "apr": 0.3718503059806042,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj",
           "name": "PUMP-USDC",
           "token_x": "PUMP",
           "token_y": "USDC",
-          "tvl_usd": 972526.464537418,
+          "tvl_usd": 969022.1175206824,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 17.466482791545058,
-          "apr": 0.04411461916225325,
+          "apy": 17.257933261045277,
+          "apr": 0.04362756340351678,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
@@ -4308,44 +4248,59 @@
           "name": "MET-SOL",
           "token_x": "MET",
           "token_y": "SOL",
-          "tvl_usd": 61164.25578670632,
+          "tvl_usd": 61712.05773649459,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 68.09395525604378,
-          "apr": 0.14238974232978047,
+          "apy": 67.61181986480076,
+          "apr": 0.14160167400583623,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
-          "name": "SOLC-SOL",
-          "token_x": "SOLC",
-          "token_y": "SOL",
-          "tvl_usd": 102566.45587939782,
+          "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 1258630.8241726134,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 214957498.67742705,
-          "apr": 4.075597242880147,
+          "apy": 11.988461078142109,
+          "apr": 0.03102553902412499,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "HbjYfcWZBjCBYTJpZkLGxqArVmZVu3mQcRudb6Wg1sVh",
           "name": "PUMP-SOL",
           "token_x": "PUMP",
           "token_y": "SOL",
-          "tvl_usd": 1039091.0428392532,
+          "tvl_usd": 1035037.7127169684,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 13.709776672205257,
-          "apr": 0.03520597602346376,
+          "apy": 13.75095453000319,
+          "apr": 0.035305207062929465,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "name": "JUP-SOL",
+          "token_x": "JUP",
+          "token_y": "SOL",
+          "tvl_usd": 1371617.0954618163,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 7.301180482491065,
+          "apr": 0.019308566682662814,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4353,44 +4308,14 @@
           "name": "ORE-SOL",
           "token_x": "ORE",
           "token_y": "SOL",
-          "tvl_usd": 197652.46453854913,
+          "tvl_usd": 195244.5535102272,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 91.49097749568088,
-          "apr": 0.17815041926342287,
+          "apy": 92.7291114130826,
+          "apr": 0.17991931823922938,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "DNtyCFbjiWNx8D92vECV4HwEr59H8pzNAajWrpkknDRj",
-          "name": "FMM-SOL",
-          "token_x": "FMM",
-          "token_y": "SOL",
-          "tvl_usd": 8.544244194466042,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 18446744073709552000,
-          "apr": 65463.90401066941,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
-          "name": "USELESS-SOL",
-          "token_x": "USELESS",
-          "token_y": "SOL",
-          "tvl_usd": 293151.2642118218,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 52.80494843980985,
-          "apr": 0.1162297068399669,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4398,29 +4323,44 @@
           "name": "NVDAx-USDC",
           "token_x": "NVDAx",
           "token_y": "USDC",
-          "tvl_usd": 124012.72663971302,
+          "tvl_usd": 124014.99549123234,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 9.88147515949751,
-          "apr": 0.025820346668338375,
+          "apy": 10.977382808642156,
+          "apr": 0.02854002698192208,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x",
-          "name": "MET-SOL",
-          "token_x": "MET",
+          "address": "J8a3ZKcDZA8HSinuCyjJggU8hnDgwkZKmwH8qDZ9nUcY",
+          "name": "JTO-SOL",
+          "token_x": "JTO",
           "token_y": "SOL",
-          "tvl_usd": 441013.383029003,
+          "tvl_usd": 12491.84771376378,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 29.5922191518708,
-          "apr": 0.07104510418858737,
+          "apy": 25154782.68817267,
+          "apr": 3.4656583418727376,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+          "token_x_mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "DNtyCFbjiWNx8D92vECV4HwEr59H8pzNAajWrpkknDRj",
+          "name": "FMM-SOL",
+          "token_x": "FMM",
+          "token_y": "SOL",
+          "tvl_usd": 8.527488172214335,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 18446744073709552000,
+          "apr": 65592.53680500861,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4428,104 +4368,104 @@
           "name": "cbBTC-SOL",
           "token_x": "cbBTC",
           "token_y": "SOL",
-          "tvl_usd": 73314.81281055948,
+          "tvl_usd": 73454.39499208942,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 10.017929371438816,
-          "apr": 0.026160451607832837,
+          "apy": 11.161073920803164,
+          "apr": 0.02899326521460712,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd",
-          "name": "BP-USDC",
-          "token_x": "BP",
-          "token_y": "USDC",
-          "tvl_usd": 2025051.12844673,
+          "address": "2J9ojyfcVcfzhaA1TPwojoCmrghsUk7aNURMe11TTdfv",
+          "name": "JELLYT-SOL",
+          "token_x": "JELLYT",
+          "token_y": "SOL",
+          "tvl_usd": 12239.306172555163,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 6.831187410624939,
-          "apr": 0.018105670347915697,
+          "apy": 18446744073709552000,
+          "apr": 32.51153092612432,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          "token_x_mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
+          "name": "SOLC-SOL",
+          "token_x": "SOLC",
+          "token_y": "SOL",
+          "tvl_usd": 111051.71730492164,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 5218034.913883682,
+          "apr": 3.0207481507001424,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x",
+          "name": "MET-SOL",
+          "token_x": "MET",
+          "token_y": "SOL",
+          "tvl_usd": 443458.8178987524,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 26.079353980846665,
+          "apr": 0.06351093122527544,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
           "address": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
           "name": "ANTFUN-USDT",
           "token_x": "ANTFUN",
           "token_y": "USDT",
-          "tvl_usd": 7303133.588795276,
+          "tvl_usd": 7322461.43554842,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 0.19538645004799624,
-          "apr": 0.0005347844957012401,
+          "apy": 0.19598383098333727,
+          "apr": 0.0005364179681167247,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
           "token_y_mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
         },
         {
-          "address": "5XRqv7LCoC5FhWKk5JN8n4kCrJs3e4KH1XsYzKeMd5Nt",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 127489.82772455909,
+          "address": "DCQw8rSm4eUkhw4CwfTBz3u8srJ7SYkSDXCLySHrHH5h",
+          "name": "ETCHY-SOL",
+          "token_x": "ETCHY",
+          "token_y": "SOL",
+          "tvl_usd": 168711.2204072909,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 20.719634225641823,
-          "apr": 0.051602514594926985,
+          "apy": 992.4904302862128,
+          "apr": 0.6572311641666473,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "2N1KNuLSt167P6p9P8HYcisTvTTv4vYTM8QJBbtv1xYU",
-          "name": "CARDS-USDC",
-          "token_x": "CARDS",
-          "token_y": "USDC",
-          "tvl_usd": 86844.44371899008,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 191.8178795501736,
-          "apr": 0.29384450142147606,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          "token_x_mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
           "address": "7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P",
           "name": "NVDAx-SOL",
           "token_x": "NVDAx",
           "token_y": "SOL",
-          "tvl_usd": 30211.509918845175,
+          "tvl_usd": 29055.86518967686,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 60.159566330433535,
-          "apr": 0.129124505460515,
+          "apy": 61.4950878245637,
+          "apr": 0.1314025700235479,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
-          "name": "SKYNET-SOL",
-          "token_x": "SKYNET",
-          "token_y": "SOL",
-          "tvl_usd": 153683.3408053319,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 41585.46295374187,
-          "apr": 1.666539190285327,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4533,59 +4473,119 @@
           "name": "Freenet-SOL",
           "token_x": "Freenet",
           "token_y": "SOL",
-          "tvl_usd": 1968.5815389469064,
+          "tvl_usd": 1668.7033428511386,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 414.6025380593094,
+          "apr": 490.5011332020613,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "AhSTBCBQZhW4DeGXwCnc4c21jV6asLdkogDGtdQnti5r",
-          "name": "cbBTC-SOL",
-          "token_x": "cbBTC",
+          "address": "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
+          "name": "USELESS-SOL",
+          "token_x": "USELESS",
           "token_y": "SOL",
-          "tvl_usd": 13982.442303535208,
+          "tvl_usd": 291893.2358794847,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 42.367793436144275,
-          "apr": 0.09682591940419,
+          "apy": 35.22382729154947,
+          "apr": 0.08270848584131658,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "token_x_mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "DCQw8rSm4eUkhw4CwfTBz3u8srJ7SYkSDXCLySHrHH5h",
-          "name": "ETCHY-SOL",
-          "token_x": "ETCHY",
+          "address": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
+          "name": "SKYNET-SOL",
+          "token_x": "SKYNET",
           "token_y": "SOL",
-          "tvl_usd": 167067.5819758284,
+          "tvl_usd": 146815.5652504121,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 930.1570505744294,
-          "apr": 0.6410311704496225,
+          "apy": 40550.82668112447,
+          "apr": 1.6595388445890182,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+          "token_x_mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
           "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "5XRqv7LCoC5FhWKk5JN8n4kCrJs3e4KH1XsYzKeMd5Nt",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 127215.94055332706,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 18.90695041403154,
+          "apr": 0.04745538581218663,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa",
           "name": "FIGHT-USDC",
           "token_x": "FIGHT",
           "token_y": "USDC",
-          "tvl_usd": 116219.16020380583,
+          "tvl_usd": 116625.42006246868,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 120.89642984913245,
-          "apr": 0.21736569538516937,
+          "apy": 109.82062113344888,
+          "apr": 0.2032426405213491,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "AhSTBCBQZhW4DeGXwCnc4c21jV6asLdkogDGtdQnti5r",
+          "name": "cbBTC-SOL",
+          "token_x": "cbBTC",
+          "token_y": "SOL",
+          "tvl_usd": 13933.253980608308,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 35.98125977016091,
+          "apr": 0.08424009066550589,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "4W21fPXsJYHgy55AjGVKQNmXKsayxSWkh4QAVajBjLHW",
+          "name": "STONK-SOL",
+          "token_x": "STONK",
+          "token_y": "SOL",
+          "tvl_usd": 74828.91869653488,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 71.719715065327,
+          "apr": 0.14824495190534948,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd",
+          "name": "BP-USDC",
+          "token_x": "BP",
+          "token_y": "USDC",
+          "tvl_usd": 2025028.0228137225,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 4.700300520046086,
+          "apr": 0.012584847217473284,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
@@ -4593,71 +4593,41 @@
           "name": "Pilly-SOL",
           "token_x": "Pilly",
           "token_y": "SOL",
-          "tvl_usd": 45014.79217265752,
+          "tvl_usd": 51592.511125229415,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 77412879023.56224,
-          "apr": 5.767664088454713,
+          "apy": 1038143284.1176596,
+          "apr": 4.525588850618542,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
-          "name": "cbBTC-WBTC",
-          "token_x": "cbBTC",
-          "token_y": "WBTC",
-          "tvl_usd": 220845.56862430295,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 1.8338876885371391,
-          "apr": 0.004978958929766121,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
-          "token_y_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
-        },
-        {
           "address": "FMpqPDF6BFXBZu2pib8YhMrwQuMAm5qMN2uf6mV3wAW1",
           "name": "BP-SOL",
           "token_x": "BP",
           "token_y": "SOL",
-          "tvl_usd": 48041.58126742958,
+          "tvl_usd": 46040.901947968574,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 123.27859289645536,
-          "apr": 0.2203108493905751,
+          "apy": 115.33139999429972,
+          "apr": 0.21036013911966944,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "8yb6CZ6aLUFoSqfk4CQ5MT84myFACAGrAngTxJNsue8S",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 95465.39661213804,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 17.963504229562098,
-          "apr": 0.04527191709220223,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
           "address": "HULPH39ikTov5n4AKVCbrPTG1rStXCcsdvu7Q1QpuayK",
           "name": "SOL-USDT",
           "token_x": "SOL",
           "token_y": "USDT",
-          "tvl_usd": 89855.53913587595,
+          "tvl_usd": 89469.88723179793,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 18.301961969926595,
-          "apr": 0.04605722488101301,
+          "apy": 17.799054584383356,
+          "apr": 0.044889540723108974,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "So11111111111111111111111111111111111111112",
@@ -4668,89 +4638,89 @@
           "name": "tSpaceX-USDC",
           "token_x": "tSpaceX",
           "token_y": "USDC",
-          "tvl_usd": 586305.9295721536,
+          "tvl_usd": 590379.5568150143,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 1.3651123190095316,
-          "apr": 0.003714804886605812,
+          "apy": 1.3533802356865188,
+          "apr": 0.003683092059034279,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "TSPXcLV76s6V2zDiZQ18kBfcbnjaE2ZzNT3ga2Pd99v",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "4XtavTkbwQpoTiQWswbyvBF3z4Cj5CjjfGGiDMZFk116",
-          "name": "CLAUDIA-SOL",
-          "token_x": "CLAUDIA",
-          "token_y": "SOL",
-          "tvl_usd": 185995.14994961716,
+          "address": "8yb6CZ6aLUFoSqfk4CQ5MT84myFACAGrAngTxJNsue8S",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 95159.03829065734,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 293.78096487129596,
-          "apr": 0.37621953622123544,
+          "apy": 15.71374525206799,
+          "apr": 0.039994089189311806,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "7U8DUKAds4SKeKU9zWNdM6iVXrsLc7fx8VUY5sw2zjWz",
-          "name": "ZBCN-SOL",
-          "token_x": "ZBCN",
-          "token_y": "SOL",
-          "tvl_usd": 31294.813228608455,
+          "address": "2N1KNuLSt167P6p9P8HYcisTvTTv4vYTM8QJBbtv1xYU",
+          "name": "CARDS-USDC",
+          "token_x": "CARDS",
+          "token_y": "USDC",
+          "tvl_usd": 86669.71194490539,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 2175.504005328692,
-          "apr": 0.8597810015619288,
+          "apy": 106.4565968853024,
+          "apr": 0.1988055813563712,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "7o3bfXjeDL6Wzuwk1VR8nvEwSJTA2hHJhBgUA95nFDDa",
-          "name": "BP-SOL",
-          "token_x": "BP",
-          "token_y": "SOL",
-          "tvl_usd": 237597.73165820644,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 29.88283349121657,
-          "apr": 0.07165924578188454,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
           "address": "A2WfsNoCP8yjxdNirEm5zVgjsM7roYtzDASQSVbffQJR",
           "name": "RUSH-USDC",
           "token_x": "RUSH",
           "token_y": "USDC",
-          "tvl_usd": 4350.0403423509015,
+          "tvl_usd": 4861.262989070755,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 1062764232.2873288,
-          "apr": 4.5323014600633496,
+          "apy": 548423190.4768167,
+          "apr": 4.343002906213631,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "3potGhhaNyzvCNq1CGh2wLbZLLMjpdPtG1Hpj8q2DDVR",
-          "name": "ETH-SOL",
-          "token_x": "ETH",
-          "token_y": "SOL",
-          "tvl_usd": 72653.41878879526,
+          "address": "H1tk6dsTZniLopJPnHnNQ4L2PDSp7he1vS7sTLeNLZMo",
+          "name": "JupSOL-INF",
+          "token_x": "JupSOL",
+          "token_y": "INF",
+          "tvl_usd": 180813.5352480264,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 17.218800337034533,
-          "apr": 0.04353607439701464,
+          "apy": 2.831289396539627,
+          "apr": 0.007649468524880688,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+          "token_x_mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+          "token_y_mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm"
+        },
+        {
+          "address": "7U8DUKAds4SKeKU9zWNdM6iVXrsLc7fx8VUY5sw2zjWz",
+          "name": "ZBCN-SOL",
+          "token_x": "ZBCN",
+          "token_y": "SOL",
+          "tvl_usd": 27545.747918039993,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 3198.4816270551382,
+          "apr": 0.962422977467038,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4758,164 +4728,74 @@
           "name": "TROLL-SOL",
           "token_x": "TROLL",
           "token_y": "SOL",
-          "tvl_usd": 64656.67252719373,
+          "tvl_usd": 65140.7963759454,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 143.4525911450672,
-          "apr": 0.2440650371816768,
+          "apy": 153.58293204785133,
+          "apr": 0.2552624279301962,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "FCn5zw4gAcfRpQgst5ThFuzBGXbbJ6RocVErgC4vJ9j1",
-          "name": "NVDAx-SOL",
-          "token_x": "NVDAx",
+          "address": "4XtavTkbwQpoTiQWswbyvBF3z4Cj5CjjfGGiDMZFk116",
+          "name": "CLAUDIA-SOL",
+          "token_x": "CLAUDIA",
           "token_y": "SOL",
-          "tvl_usd": 125582.80399144789,
+          "tvl_usd": 184621.58893818813,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 55.0220141726693,
-          "apr": 0.1201809122623563,
+          "apy": 214.59677131484605,
+          "apr": 0.3144994168034261,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+          "token_x_mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
-          "name": "SI-SOL",
-          "token_x": "SI",
-          "token_y": "SOL",
-          "tvl_usd": 39819.187566000954,
+          "address": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
+          "name": "cbBTC-WBTC",
+          "token_x": "cbBTC",
+          "token_y": "WBTC",
+          "tvl_usd": 219005.57967280835,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 789.2864642982945,
-          "apr": 0.600494200056684,
+          "apy": 1.3605042101491271,
+          "apr": 0.003702349209617523,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "token_y_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
         },
         {
           "address": "4ZWg3FrdWNQyR46yPdQ1oNavSC8jLNvj2rHD3BL6tbir",
           "name": "Cheese-SOL",
           "token_x": "Cheese",
           "token_y": "SOL",
-          "tvl_usd": 12181.33053149062,
+          "tvl_usd": 11821.953732596196,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
           "apy": 18446744073709552000,
-          "apr": 13.799943267795753,
+          "apr": 13.965313492035422,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "DGWYaFwGEU5T5Vobna9Q3XrnYqV74uaGUwZbX4boXCxp",
-          "name": "HELP-SOL",
-          "token_x": "HELP",
+          "address": "7o3bfXjeDL6Wzuwk1VR8nvEwSJTA2hHJhBgUA95nFDDa",
+          "name": "BP-SOL",
+          "token_x": "BP",
           "token_y": "SOL",
-          "tvl_usd": 18873.81145829459,
+          "tvl_usd": 236903.83483298993,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 28821893137045332,
-          "apr": 9.55083146249172,
+          "apy": 24.165872679544176,
+          "apr": 0.059318454554840666,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "HX6RGDeDg2X1vKuYxba39cdo8d6uTbvHkv6tpEqkBuKk",
-          "name": "SOLC-SOL",
-          "token_x": "SOLC",
-          "token_y": "SOL",
-          "tvl_usd": 12683.976228260615,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 50703826.774115995,
-          "apr": 3.6645462178812434,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "4W21fPXsJYHgy55AjGVKQNmXKsayxSWkh4QAVajBjLHW",
-          "name": "STONK-SOL",
-          "token_x": "STONK",
-          "token_y": "SOL",
-          "tvl_usd": 75275.08131010747,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 44.67819789980172,
-          "apr": 0.10124073859916802,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "BkocTzcvrhjwy38EYVyvhhVydeyqedasLVCJ8Z2HFyCN",
-          "name": "neet-SOL",
-          "token_x": "neet",
-          "token_y": "SOL",
-          "tvl_usd": 209362.43375415023,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 368.7167430889395,
-          "apr": 0.42413759694577446,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "Ad36eQiYRSJEKdTjCYR1UhFBKkWWr9MUf3iG4zM5pwHB",
-          "name": "SPYx-SOL",
-          "token_x": "SPYx",
-          "token_y": "SOL",
-          "tvl_usd": 60296.04441540064,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 124.35758280539092,
-          "apr": 0.22163454702295368,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
-          "name": "Bonk-USDC",
-          "token_x": "Bonk",
-          "token_y": "USDC",
-          "tvl_usd": 149754.05134461616,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 38.27155433589529,
-          "apr": 0.08882006569532482,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
-          "name": "ANSEM-SOL",
-          "token_x": "ANSEM",
-          "token_y": "SOL",
-          "tvl_usd": 110765.86872740512,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 66.69010618123,
-          "apr": 0.14008878648488227,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+          "token_x_mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -4923,119 +4803,89 @@
           "name": "XMR-USDC",
           "token_x": "XMR",
           "token_y": "USDC",
-          "tvl_usd": 2708.8418909357456,
+          "tvl_usd": 1497.6456687138136,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 231.64563989995503,
-          "apr": 0.3290049310776179,
+          "apy": 971.4932350491724,
+          "apr": 0.6518794673262504,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "92iqiEu5XADScMugFLSjaQUqS1uAKWeCsstNuJo35Cbs",
-          "name": "mihao-SOL",
-          "token_x": "mihao",
+          "address": "2yAWrnLhNdUqm3bz2JRYY3CrY8jMoDdzxWf1EG2ZdcsV",
+          "name": "FRONTIER-SOL",
+          "token_x": "FRONTIER",
           "token_y": "SOL",
-          "tvl_usd": 14895.672268502904,
+          "tvl_usd": 4584.671618689716,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 3150.9485572156427,
-          "apr": 0.9584079526696914,
+          "apy": 64051154.73430897,
+          "apr": 3.7309355717279136,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+          "token_x_mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "CLM92hJx6CGNBqTifR6Lvcvs3BuFbGWw1U4zLHELzQFL",
-          "name": "SOL-USDC",
-          "token_x": "SOL",
-          "token_y": "USDC",
-          "tvl_usd": 61170.51552114183,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 16.61615293721359,
-          "apr": 0.04212328340350325,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "So11111111111111111111111111111111111111112",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "91frqiUABs1d5eXTatWgZz5urnDMzxVvfEPLmVVhpAQz",
-          "name": "neet-USDC",
+          "address": "BkocTzcvrhjwy38EYVyvhhVydeyqedasLVCJ8Z2HFyCN",
+          "name": "neet-SOL",
           "token_x": "neet",
-          "token_y": "USDC",
-          "tvl_usd": 123265.24730553872,
+          "token_y": "SOL",
+          "tvl_usd": 206547.79653967015,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 193.87333371828493,
-          "apr": 0.295773164905333,
+          "apy": 374.3692800528853,
+          "apr": 0.42743581737098346,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ",
+          "address": "8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
           "name": "SI-SOL",
           "token_x": "SI",
           "token_y": "SOL",
-          "tvl_usd": 275349.73163256235,
+          "tvl_usd": 39494.0606834144,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 132.4597140509654,
-          "apr": 0.23137596094139232,
+          "apy": 619.8333102241587,
+          "apr": 0.5422455390883806,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "CcG3fyDZn6uXTV5p2TV9cceCA2YhE3bUMLeXGn6vZSNr",
-          "name": "CATE-SOL",
-          "token_x": "CATE",
-          "token_y": "SOL",
-          "tvl_usd": 34060.52224324991,
+          "address": "91frqiUABs1d5eXTatWgZz5urnDMzxVvfEPLmVVhpAQz",
+          "name": "neet-USDC",
+          "token_x": "neet",
+          "token_y": "USDC",
+          "tvl_usd": 122089.85171195972,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 293.7063764902951,
-          "apr": 0.37616744129182367,
+          "apy": 212.12273474228903,
+          "apr": 0.31232955885253455,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
+          "token_x_mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "6WgCjNzuV4r3jXSiF3ge8oFnvKFpuKa7Q8sgncTCwBhw",
-          "name": "PLAY-SOL",
-          "token_x": "PLAY",
+          "address": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
+          "name": "ANSEM-SOL",
+          "token_x": "ANSEM",
           "token_y": "SOL",
-          "tvl_usd": 19636.412836809912,
+          "tvl_usd": 111121.78902993083,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 84155948911884.45,
-          "apr": 7.813083013325183,
+          "apy": 65.8659345868879,
+          "apr": 0.13872892133246484,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "HDojZeCdUee8nczxsc9MeiMKVF961HqEFeKEvHw74xVR",
-          "name": "PEPE-SOL",
-          "token_x": "PEPE",
-          "token_y": "SOL",
-          "tvl_usd": 55423.86470338619,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 121.65882405375912,
-          "apr": 0.21831170310123413,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+          "token_x_mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -5043,14 +4893,89 @@
           "name": "TWO-SOL",
           "token_x": "TWO",
           "token_y": "SOL",
-          "tvl_usd": 32790.175557191345,
+          "tvl_usd": 30327.01323093406,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 112712.0177929429,
-          "apr": 1.9442223751897576,
+          "apy": 348373.41275540425,
+          "apr": 2.259714146576614,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "8J489HBdERfvnyEkMqEvUd8oBRkJoHeDVjRJVPJFYZMR",
+          "name": "IMAGINE-SOL",
+          "token_x": "IMAGINE",
+          "token_y": "SOL",
+          "tvl_usd": 19298.397482637403,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 161166078.7352973,
+          "apr": 3.993508343035272,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "9JbJHAxgfJ7iedEde1pD2haqMJZ4Z4n3FcbroB2nZJT3",
+          "name": "META-USDC",
+          "token_x": "META",
+          "token_y": "USDC",
+          "tvl_usd": 177306.70171578258,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 677.6992805921057,
+          "apr": 0.5635462923031522,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "92iqiEu5XADScMugFLSjaQUqS1uAKWeCsstNuJo35Cbs",
+          "name": "mihao-SOL",
+          "token_x": "mihao",
+          "token_y": "SOL",
+          "tvl_usd": 15085.429423134296,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 3013.178377190499,
+          "apr": 0.9464312267481696,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "HToiT8XK8GHgAT4N3oGXadc7opdApPwsbCL9tFRYa3Rg",
+          "name": "USDT-SOL",
+          "token_x": "USDT",
+          "token_y": "SOL",
+          "tvl_usd": 11960.894413737433,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 79.5913745484561,
+          "apr": 0.16054351218971674,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "6WgCjNzuV4r3jXSiF3ge8oFnvKFpuKa7Q8sgncTCwBhw",
+          "name": "PLAY-SOL",
+          "token_x": "PLAY",
+          "token_y": "SOL",
+          "tvl_usd": 15804.76311304071,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 47304971862953730,
+          "apr": 9.699645486328494,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -5058,29 +4983,44 @@
           "name": "DJT-SOL",
           "token_x": "DJT",
           "token_y": "SOL",
-          "tvl_usd": 9506.207489389568,
+          "tvl_usd": 9476.261471617405,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 3060.6164375440103,
-          "apr": 0.9506137848950028,
+          "apy": 3137.8091473294467,
+          "apr": 0.95728776158471,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "AqqQuXtFzNHrJ8vWfemRipANptDvviB42C3gf3nR3z9J",
-          "name": "STRK-SOL",
-          "token_x": "STRK",
+          "address": "CcG3fyDZn6uXTV5p2TV9cceCA2YhE3bUMLeXGn6vZSNr",
+          "name": "CATE-SOL",
+          "token_x": "CATE",
           "token_y": "SOL",
-          "tvl_usd": 29810.57696877557,
+          "tvl_usd": 34049.81557863986,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 324.25610463613134,
-          "apr": 0.3967210566291653,
+          "apy": 260.74784780524277,
+          "apr": 0.35212784614641107,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+          "token_x_mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "FCn5zw4gAcfRpQgst5ThFuzBGXbbJ6RocVErgC4vJ9j1",
+          "name": "NVDAx-SOL",
+          "token_x": "NVDAx",
+          "token_y": "SOL",
+          "tvl_usd": 125180.55212845444,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 41.78544724975115,
+          "apr": 0.09570187302947036,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -5088,44 +5028,149 @@
           "name": "baton-SOL",
           "token_x": "baton",
           "token_y": "SOL",
-          "tvl_usd": 86091.95139977949,
+          "tvl_usd": 85596.95610232787,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 283.69760610846726,
-          "apr": 0.36908618385827807,
+          "apy": 291.3746591509672,
+          "apr": 0.3745339121022167,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
+          "address": "Ad36eQiYRSJEKdTjCYR1UhFBKkWWr9MUf3iG4zM5pwHB",
+          "name": "SPYx-SOL",
+          "token_x": "SPYx",
+          "token_y": "SOL",
+          "tvl_usd": 60143.27777562555,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 105.16783198458144,
+          "apr": 0.19708660490182495,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+          "name": "JupSOL-JitoSOL",
+          "token_x": "JupSOL",
+          "token_y": "JitoSOL",
+          "tvl_usd": 235011.3255501952,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 0.9839994150648624,
+          "apr": 0.002682747401488881,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+          "token_y_mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+        },
+        {
+          "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+          "name": "Bonk-USDC",
+          "token_x": "Bonk",
+          "token_y": "USDC",
+          "tvl_usd": 149074.36328263435,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 32.20083210521707,
+          "apr": 0.0765092631975782,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "CLM92hJx6CGNBqTifR6Lvcvs3BuFbGWw1U4zLHELzQFL",
+          "name": "SOL-USDC",
+          "token_x": "SOL",
+          "token_y": "USDC",
+          "tvl_usd": 61070.31820996094,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 14.528364802499262,
+          "apr": 0.03717193002553064,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "So11111111111111111111111111111111111111112",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "address": "AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ",
+          "name": "SI-SOL",
+          "token_x": "SI",
+          "token_y": "SOL",
+          "tvl_usd": 274993.9829706444,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 109.60133080363796,
+          "apr": 0.20295557128885872,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "4HTy7aTjPm5PTSEws2yWRDPX6gjWM6sC2dV5mv9u8JsH",
+          "name": "OPENAI-USDC",
+          "token_x": "OPENAI",
+          "token_y": "USDC",
+          "tvl_usd": 218109.5798801017,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 94.85249137189815,
+          "apr": 0.18292673234413231,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
           "address": "J1kScQm3ayowR1FrfoMTbtufjHuXb3Ha1EASpfRfz9mo",
           "name": "GPRO-USDC",
           "token_x": "GPRO",
           "token_y": "USDC",
-          "tvl_usd": 13133.10349989035,
+          "tvl_usd": 13138.3146071054,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 1023.3826808320532,
-          "apr": 0.6649212555430146,
+          "apy": 852.1827603542615,
+          "apr": 0.6193310151672982,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH",
           "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         {
-          "address": "HToiT8XK8GHgAT4N3oGXadc7opdApPwsbCL9tFRYa3Rg",
-          "name": "USDT-SOL",
-          "token_x": "USDT",
+          "address": "AqqQuXtFzNHrJ8vWfemRipANptDvviB42C3gf3nR3z9J",
+          "name": "STRK-SOL",
+          "token_x": "STRK",
           "token_y": "SOL",
-          "tvl_usd": 11973.327852314556,
+          "tvl_usd": 29709.978099890886,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 69.8963940786834,
-          "apr": 0.1453160620737999,
+          "apy": 269.1458571386542,
+          "apr": 0.3584550715779545,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "token_x_mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+          "token_y_mint": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "address": "HX6RGDeDg2X1vKuYxba39cdo8d6uTbvHkv6tpEqkBuKk",
+          "name": "SOLC-SOL",
+          "token_x": "SOLC",
+          "token_y": "SOL",
+          "tvl_usd": 7007.479612612712,
+          "volume_24h_usd": null,
+          "fees_24h_usd": null,
+          "apy": 519672792.82534254,
+          "apr": 4.327610488446323,
+          "bin_step": null,
+          "age_hours": null,
+          "token_x_mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
@@ -5133,11 +5178,11 @@
           "name": "JUP-USDC",
           "token_x": "JUP",
           "token_y": "USDC",
-          "tvl_usd": 176331.634416574,
+          "tvl_usd": 175711.2429042005,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 12.386368500895184,
-          "apr": 0.03199757496362258,
+          "apy": 10.77260627254537,
+          "apr": 0.028033879977043683,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
@@ -5148,329 +5193,284 @@
           "name": "JUP-SOL",
           "token_x": "JUP",
           "token_y": "SOL",
-          "tvl_usd": 26517.435692310977,
+          "tvl_usd": 25373.384369880303,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 36.90783135773119,
-          "apr": 0.08610218354865988,
+          "apy": 32.453703426310064,
+          "apr": 0.07703321433206295,
           "bin_step": null,
           "age_hours": null,
           "token_x_mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT",
-          "name": "TTWO-SOL",
-          "token_x": "TTWO",
+          "address": "DGWYaFwGEU5T5Vobna9Q3XrnYqV74uaGUwZbX4boXCxp",
+          "name": "HELP-SOL",
+          "token_x": "HELP",
           "token_y": "SOL",
-          "tvl_usd": 22482.108284164096,
+          "tvl_usd": 15395.296368725794,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 143.8212510455535,
-          "apr": 0.24448061234780633,
+          "apy": 44112284649283.81,
+          "apr": 7.622457048777685,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+          "token_x_mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
           "token_y_mint": "So11111111111111111111111111111111111111112"
         },
         {
-          "address": "88LoXa6pK8RjStugRxTwz3scTHMc986y7xE1DLNbwfPy",
-          "name": "PUMP-USDC",
-          "token_x": "PUMP",
-          "token_y": "USDC",
-          "tvl_usd": 151072.95922520128,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 28.963602341464263,
-          "apr": 0.06971196590663613,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-        },
-        {
-          "address": "2yAWrnLhNdUqm3bz2JRYY3CrY8jMoDdzxWf1EG2ZdcsV",
-          "name": "FRONTIER-SOL",
-          "token_x": "FRONTIER",
+          "address": "8iibPkw7zbNHMPcihHeBgcL7rDnHteZb2NfvTy8bNm7d",
+          "name": "INF-SOL",
+          "token_x": "INF",
           "token_y": "SOL",
-          "tvl_usd": 4799.236491002683,
+          "tvl_usd": 114223.48864980692,
           "volume_24h_usd": null,
           "fees_24h_usd": null,
-          "apy": 1762926.4982801145,
-          "apr": 2.7149326835434766,
+          "apy": 2.7378044171937788,
+          "apr": 0.007400265187047889,
           "bin_step": null,
           "age_hours": null,
-          "token_x_mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+          "token_x_mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
           "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
-          "name": "TWO-SOL",
-          "token_x": "TWO",
-          "token_y": "SOL",
-          "tvl_usd": 85362.81870012134,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 9531.579601529997,
-          "apr": 1.259268969939268,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-          "token_y_mint": "So11111111111111111111111111111111111111112"
-        },
-        {
-          "address": "4HTy7aTjPm5PTSEws2yWRDPX6gjWM6sC2dV5mv9u8JsH",
-          "name": "OPENAI-USDC",
-          "token_x": "OPENAI",
-          "token_y": "USDC",
-          "tvl_usd": 218090.9991767072,
-          "volume_24h_usd": null,
-          "fees_24h_usd": null,
-          "apy": 88.16012220425331,
-          "apr": 0.1733344695061247,
-          "bin_step": null,
-          "age_hours": null,
-          "token_x_mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
-          "token_y_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         }
       ],
       "url": "https://dlmm.datapi.meteora.ag/swagger-ui/",
       "note": "Métricas apenas quando presentes na resposta; APY não calculado a partir de volume."
     },
     "jupiter": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "prices": {
         "SOL": {
-          "usd": 60.027927385063954,
-          "change24h": -2.4677467717638826,
-          "liquidity": 689772799.2911015,
-          "blockId": 486357773,
+          "usd": 59.767489706197374,
+          "change24h": -2.7374471364204775,
+          "liquidity": 685426666.0685227,
+          "blockId": 486417256,
           "mint": "So11111111111111111111111111111111111111112"
         },
         "USDC": {
-          "usd": 0.9996561826088782,
-          "change24h": -0.00973509764911635,
-          "liquidity": 341106015.0434486,
-          "blockId": 486357777,
+          "usd": 0.9996584465419622,
+          "change24h": -0.012731746232074502,
+          "liquidity": 340120189.6601498,
+          "blockId": 486417252,
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
         },
         "JUP": {
-          "usd": 0.19700620285615966,
-          "change24h": -1.7739634407285871,
-          "liquidity": 3356104.276318101,
-          "blockId": 486357774,
+          "usd": 0.19596136086116137,
+          "change24h": -2.5058473918418795,
+          "liquidity": 3340522.488383709,
+          "blockId": 486416877,
           "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
         }
       },
       "url": "https://developers.jup.ag/docs/price"
     },
     "gecko_solana": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "pools": [
-        {
-          "id": "solana_HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-          "network": "solana",
-          "name": "TAPP / SOL",
-          "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-          "reserve_usd": 70566.091,
-          "volume_24h_usd": 2084004.9751763,
-          "price_change_24h_pct": 10.551,
-          "url": "https://www.geckoterminal.com/solana/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
-        },
         {
           "id": "solana_HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
           "network": "solana",
           "name": "$1 / SOL",
           "address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
-          "reserve_usd": 370030.3322,
-          "volume_24h_usd": 1056831.04337137,
-          "price_change_24h_pct": 199.392,
+          "reserve_usd": 367383.8721,
+          "volume_24h_usd": 1263629.96586782,
+          "price_change_24h_pct": 131.405,
           "url": "https://www.geckoterminal.com/solana/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez"
-        },
-        {
-          "id": "solana_3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
-          "network": "solana",
-          "name": "Freenet / SOL",
-          "address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
-          "reserve_usd": 19842.9333,
-          "volume_24h_usd": 2826163.12477097,
-          "price_change_24h_pct": 188.146,
-          "url": "https://www.geckoterminal.com/solana/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx"
         },
         {
           "id": "solana_AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
           "network": "solana",
           "name": "FlyTrader / SOL",
           "address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
-          "reserve_usd": 20638.0766,
-          "volume_24h_usd": 1861302.36978798,
-          "price_change_24h_pct": 214.587,
+          "reserve_usd": 16701.7592,
+          "volume_24h_usd": 1947442.96504189,
+          "price_change_24h_pct": 108.2,
           "url": "https://www.geckoterminal.com/solana/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz"
         },
         {
-          "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+          "id": "solana_3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
           "network": "solana",
-          "name": "CLAUDIA / SOL",
-          "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-          "reserve_usd": 423483.4062,
-          "volume_24h_usd": 290133.942738742,
-          "price_change_24h_pct": -6.611,
-          "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+          "name": "Freenet / SOL",
+          "address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+          "reserve_usd": 18982.2101,
+          "volume_24h_usd": 2884801.45746241,
+          "price_change_24h_pct": 161.094,
+          "url": "https://www.geckoterminal.com/solana/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx"
         },
         {
-          "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+          "id": "solana_HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
           "network": "solana",
-          "name": "USELESS / SOL",
-          "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
-          "reserve_usd": 2869934.7199,
-          "volume_24h_usd": 891323.736907431,
-          "price_change_24h_pct": -4.085,
-          "url": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp"
-        },
-        {
-          "id": "solana_AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-          "network": "solana",
-          "name": "JELLYT / SOL",
-          "address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-          "reserve_usd": 35008.2168,
-          "volume_24h_usd": 703232.795314931,
-          "price_change_24h_pct": -58.934,
-          "url": "https://www.geckoterminal.com/solana/pools/AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv"
-        },
-        {
-          "id": "solana_H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
-          "network": "solana",
-          "name": "FMM / SOL",
-          "address": "H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
-          "reserve_usd": 9299.7803,
-          "volume_24h_usd": 1963156.63449783,
-          "price_change_24h_pct": -23.944,
-          "url": "https://www.geckoterminal.com/solana/pools/H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP"
-        },
-        {
-          "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-          "network": "solana",
-          "name": "JOB / SOL",
-          "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-          "reserve_usd": 69669.7897,
-          "volume_24h_usd": 1079378.4942042,
-          "price_change_24h_pct": -60.098,
-          "url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+          "name": "TAPP / SOL",
+          "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+          "reserve_usd": 51941.2694,
+          "volume_24h_usd": 1561362.89434702,
+          "price_change_24h_pct": -53.339,
+          "url": "https://www.geckoterminal.com/solana/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
         },
         {
           "id": "solana_2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
           "network": "solana",
           "name": "DEX / SOL",
           "address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
-          "reserve_usd": 16816.5365,
-          "volume_24h_usd": 898139.346216974,
-          "price_change_24h_pct": 145.394,
+          "reserve_usd": 16339.2666,
+          "volume_24h_usd": 925404.338491691,
+          "price_change_24h_pct": 129.591,
           "url": "https://www.geckoterminal.com/solana/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH"
         },
         {
-          "id": "solana_4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+          "id": "solana_H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
           "network": "solana",
-          "name": "Scanny / SOL",
-          "address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
-          "reserve_usd": 22632.6629,
-          "volume_24h_usd": 1122448.76652338,
-          "price_change_24h_pct": 321.632,
-          "url": "https://www.geckoterminal.com/solana/pools/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq"
+          "name": "FMM / SOL",
+          "address": "H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
+          "reserve_usd": 8055.1016,
+          "volume_24h_usd": 1970632.75644486,
+          "price_change_24h_pct": -38.774,
+          "url": "https://www.geckoterminal.com/solana/pools/H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP"
         },
         {
           "id": "solana_6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
           "network": "solana",
           "name": "DEXDATA / SOL",
           "address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-          "reserve_usd": 32335.5085,
-          "volume_24h_usd": 401610.421401254,
-          "price_change_24h_pct": 102.04,
+          "reserve_usd": 33041.7238,
+          "volume_24h_usd": 434744.376009815,
+          "price_change_24h_pct": 157.205,
           "url": "https://www.geckoterminal.com/solana/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ"
         },
         {
-          "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+          "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
           "network": "solana",
-          "name": "CATE / SOL",
-          "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
-          "reserve_usd": 1205347.2701,
-          "volume_24h_usd": 126480.926511813,
-          "price_change_24h_pct": -5.301,
-          "url": "https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
+          "name": "CLAUDIA / SOL",
+          "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+          "reserve_usd": 422996.3418,
+          "volume_24h_usd": 277465.857139294,
+          "price_change_24h_pct": -12.097,
+          "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+        },
+        {
+          "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+          "network": "solana",
+          "name": "JOB / SOL",
+          "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+          "reserve_usd": 71118.3421,
+          "volume_24h_usd": 1014993.55018353,
+          "price_change_24h_pct": -43.085,
+          "url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        {
+          "id": "solana_AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+          "network": "solana",
+          "name": "JELLYT / SOL",
+          "address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+          "reserve_usd": 35512.8872,
+          "volume_24h_usd": 568364.985189341,
+          "price_change_24h_pct": -33.479,
+          "url": "https://www.geckoterminal.com/solana/pools/AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv"
+        },
+        {
+          "id": "solana_4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
+          "network": "solana",
+          "name": "ZANT / SOL",
+          "address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
+          "reserve_usd": 63786.804,
+          "volume_24h_usd": 1626317.62824284,
+          "price_change_24h_pct": 713.123,
+          "url": "https://www.geckoterminal.com/solana/pools/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF"
+        },
+        {
+          "id": "solana_4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+          "network": "solana",
+          "name": "Scanny / SOL",
+          "address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+          "reserve_usd": 20642.6218,
+          "volume_24h_usd": 567013.3121994,
+          "price_change_24h_pct": -23.94,
+          "url": "https://www.geckoterminal.com/solana/pools/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq"
         },
         {
           "id": "solana_3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
           "network": "solana",
           "name": "SOLC / SOL",
           "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-          "reserve_usd": 101585.0254,
-          "volume_24h_usd": 481542.657277422,
-          "price_change_24h_pct": -31.964,
+          "reserve_usd": 101223.5925,
+          "volume_24h_usd": 413097.757169814,
+          "price_change_24h_pct": -8.311,
           "url": "https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC"
+        },
+        {
+          "id": "solana_5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+          "network": "solana",
+          "name": "neet / SOL",
+          "address": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+          "reserve_usd": 1496081.1198,
+          "volume_24h_usd": 756396.344880779,
+          "price_change_24h_pct": 8.488,
+          "url": "https://www.geckoterminal.com/solana/pools/5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy"
         },
         {
           "id": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
           "network": "solana",
           "name": "AgenC / SOL",
           "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
-          "reserve_usd": 179392.3997,
-          "volume_24h_usd": 195642.832565364,
-          "price_change_24h_pct": -17.647,
+          "reserve_usd": 181371.2514,
+          "volume_24h_usd": 227060.054711542,
+          "price_change_24h_pct": -12.558,
           "url": "https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
-        },
-        {
-          "id": "solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
-          "network": "solana",
-          "name": "TROLL / SOL",
-          "address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
-          "reserve_usd": 1722234.2517,
-          "volume_24h_usd": 299859.60635227,
-          "price_change_24h_pct": -3.517,
-          "url": "https://www.geckoterminal.com/solana/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama"
         },
         {
           "id": "solana_uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
           "network": "solana",
           "name": "ZOGE / ZEC",
           "address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-          "reserve_usd": 97978.4022,
-          "volume_24h_usd": 114541.373579862,
-          "price_change_24h_pct": 25.77,
+          "reserve_usd": 92690.6109,
+          "volume_24h_usd": 113748.357301351,
+          "price_change_24h_pct": -5.242,
           "url": "https://www.geckoterminal.com/solana/pools/uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye"
+        },
+        {
+          "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+          "network": "solana",
+          "name": "CATE / SOL",
+          "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+          "reserve_usd": 1208777.7959,
+          "volume_24h_usd": 103819.652867844,
+          "price_change_24h_pct": -0.237,
+          "url": "https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
         },
         {
           "id": "solana_BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY",
           "network": "solana",
           "name": "unpaid / SOL",
           "address": "BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY",
-          "reserve_usd": 6720.4055,
-          "volume_24h_usd": 803994.570205669,
-          "price_change_24h_pct": -54.563,
+          "reserve_usd": 3809.8534,
+          "volume_24h_usd": 808698.279731996,
+          "price_change_24h_pct": -81.995,
           "url": "https://www.geckoterminal.com/solana/pools/BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY"
         },
         {
-          "id": "solana_2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+          "id": "solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
           "network": "solana",
-          "name": "ZEC / SOL",
-          "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
-          "reserve_usd": 5151593.9708,
-          "volume_24h_usd": 3738640.94669986,
-          "price_change_24h_pct": -3.276,
-          "url": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C"
+          "name": "TROLL / SOL",
+          "address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+          "reserve_usd": 1721781.3383,
+          "volume_24h_usd": 305524.054288659,
+          "price_change_24h_pct": -1.215,
+          "url": "https://www.geckoterminal.com/solana/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama"
         },
         {
-          "id": "solana_6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+          "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
           "network": "solana",
-          "name": "JESUS / SOL",
-          "address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
-          "reserve_usd": 1821.1035,
-          "volume_24h_usd": 12697.79704563,
-          "price_change_24h_pct": -94.16,
-          "url": "https://www.geckoterminal.com/solana/pools/6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN"
+          "name": "USELESS / SOL",
+          "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+          "reserve_usd": 2870084.1964,
+          "volume_24h_usd": 439517.115911712,
+          "price_change_24h_pct": -6.661,
+          "url": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp"
         }
       ]
     },
     "kamino_liquidity": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "url": "https://api.kamino.finance/strategies?env=mainnet-beta&status=LIVE",
       "strategies": [
         {
@@ -6677,8 +6677,232 @@
       "note": "Catálogo oficial de estratégias Kamino; endpoint não comprova TVL/APY. Não atribuir rendimento ou risco sem outras métricas verificáveis."
     },
     "social_radar": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "posts": [
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@earthdailyrecordnews",
+          "text": "Bitcoin and the Federal Reserve 113th Birthday Debate Sean Hagan marks the 113th birthday of the Federal Reserve by examining the declining purchasing power of the dollar and the appeal of Bitcoin. # News # Crypto # Bitcoin # FederalReserve https://www. earthdailyrecord.com/business/ bitcoin-and-the-federal-reserve-113th-birthday-debate-ed6e4f",
+          "published_at": "2026-12-27T00:52:12.064Z",
+          "url": "https://mastodon.social/@earthdailyrecordnews/117855533928096888",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "defi",
+          "author": "@FeeLoop",
+          "text": "📊 Feeloop Market Digest ⚡【Arbitrage】 🔥 Max Funding: MOVE/USDT (-5055.4% APR (Short Pay Long)) 💧【LP Terminal】 🟢 Pools: 4.1M 📈 Top LP: [BSC] 0X55D3...7955/0XCAFD...9E20 (5053.0% APR) 👉 https:// feeloop.xyz ⏱️ 00:45 UTC | # Crypto # DeFi",
+          "published_at": "2026-12-27T00:45:05.121Z",
+          "url": "https://mastodon.social/@FeeLoop/117855505947061601",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@ranx",
+          "text": "I&#39;ve always known Roddy was an idiot. Now I have definitive proof, he&#39;s a crypto bro # bitcoin # SlowHorses",
+          "published_at": "2026-12-27T00:35:13.118Z",
+          "url": "https://mastodon.social/@ranx/117855467150247154",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@canadianbryan",
+          "text": "*Shy wave to any # bitcoin millionaires out there* https:// bsd.network/@brynet/1177741057 67629867 # foss # opensource",
+          "published_at": "2026-12-27T00:31:26.885Z",
+          "url": "https://mastodon.social/@canadianbryan/117855452315486170",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@basisdesk@mstdn.social",
+          "text": "Crypto market close, Dec. 26: Bitcoin edges down 1.1% to $49,299 Bitcoin ended the UTC day at $49,299 after a $48,684–$50,041 range; 6 of the 50 largest crypto assets rose and 35 fell. Movers, whale flows, stablecoins and sentiment inside. https:// basisdesk.news/news/crypto-mar ket-close-december-26-2026?utm_source=mastodon # MarketClose # Bitcoin # Crypto # Ethereum # XMR",
+          "published_at": "2026-12-27T00:05:50.000Z",
+          "url": "https://mstdn.social/@basisdesk/117855351632175563",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@bchprice@privacysafe.social",
+          "text": "BCH Price: $185.41 BCH Market Cap: $3.73b # bch # bitcoincash # bitcoin # BitcoinIsCash",
+          "published_at": "2026-12-27T00:05:07.000Z",
+          "url": "https://privacysafe.social/@bchprice/117855348821651748",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@bitcoininsider",
+          "text": "Bitcoin Holds Near $49,000 With Sentiment Stuck at 15 and Ether at $1,576: Saturday Evening Market Update Bitcoin holds near $49,239 late on Saturday after a week that ran from about $43,774 to $50,681, ether trades near $1,576, and sentiment is stuck at 15 while the next difficulty cut of… https://www. bitcoininsider.org/article/bit coin-holds-near-49000-extreme-fear-15-ether-1576-december-26-evening-market-update?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
+          "published_at": "2026-12-27T00:04:07.368Z",
+          "url": "https://mastodon.social/@bitcoininsider/117855344877138139",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@bitcoininsider",
+          "text": "Ether Is Down 47% in 2026 and Bitcoin 44%, Leaving the ETH/BTC Ratio About 6% Lower Our calculation from Coinbase daily data shows ether down about 47 percent in 2026 and bitcoin about 44 percent, leaving the ETH/BTC ratio roughly 6 percent lower, though ether has outpaced b… https://www. bitcoininsider.org/article/eth er-down-47-percent-in-2026-bitcoin-down-44-percent-eth-btc-ratio-falls-5-6-percent?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
+          "published_at": "2026-12-27T00:00:56.144Z",
+          "url": "https://mastodon.social/@bitcoininsider/117855332344045597",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@bitcoininsider",
+          "text": "UAE-Backed Investors Have Also Exited Their 49% Stake in the Trump Family’s Proposed Crypto Bank, a Source Tells CNBC A person familiar with the matter told CNBC the UAE-backed investors are fully exited from the holding company behind the Trump family’s proposed crypto ban… https://www. bitcoininsider.org/article/uae -investors-exit-49-percent-stake-in-trump-family-proposed-crypto-bank-holding-company-source-says?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
+          "published_at": "2026-12-26T23:56:48.984Z",
+          "url": "https://mastodon.social/@bitcoininsider/117855316146702474",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "CryptoNews publishes Perplexity AI article on a possible $150,000 Bitcoin bull run CryptoNews has published a report headlined as a Perplexity AI forecast of a Bitcoin bull run toward $150,000, but the underlying analysis is not in the supplied text. https:// newisty.com/blog/cryptonews-pu blishes-perplexity-ai-article-on-a-possible-150000-bitcoin-bull-run?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # perplexityai # priceprediction",
+          "published_at": "2026-12-26T23:51:02.929Z",
+          "url": "https://mastodon.social/@newisty/117855293465677543",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "US spot bitcoin ETFs set for first year of net outflows after $7.45 billion leaves US spot bitcoin ETFs are on track for their first calendar year of net outflows, with $7.45 billion gone so far and four trading sessions left in 2026. https:// newisty.com/blog/us-spot-bitco in-etfs-set-for-first-year-of-net-outflows-after-745-billion-leaves?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # bitcoinetf # etfoutflows",
+          "published_at": "2026-12-26T23:45:32.213Z",
+          "url": "https://mastodon.social/@newisty/117855271793968537",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "U.Today page on Satoshi Nakamoto Polymarket odds blocked and could not be verified The U.Today article about Satoshi Nakamoto odds on Polymarket returned a 403 error and showed only a security check, so no details could be confirmed. https:// newisty.com/blog/utoday-page-o n-satoshi-nakamoto-polymarket-odds-blocked-and-could-not-be-verified?utm_source=social&amp;utm_campaign=crypto_news # satoshinakamoto # polymarket # bitcoin",
+          "published_at": "2026-12-26T23:40:52.172Z",
+          "url": "https://mastodon.social/@newisty/117855253441154369",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "Bitmax to sell its entire 551.5 BTC treasury at a loss of just over 50% Bitmax, South Korea&#39;s largest listed Bitcoin holder, plans to sell all 551.5 BTC by Dec 31 at a loss of just over 50%, then raise 46 billion won. https:// newisty.com/blog/bitmax-to-sel l-its-entire-5515-btc-treasury-at-a-loss-of-just-over-50?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # bitmax # southkorea",
+          "published_at": "2026-12-26T23:36:04.307Z",
+          "url": "https://mastodon.social/@newisty/117855234575855729",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "China drafts rules to widen crypto mining ban to rig makers and mining pools China&#39;s NDRC has drafted rules that would extend its crypto mining ban to rig manufacturing, sales, repairs and mining pools. Comments run to Jan 21, 2027. https:// newisty.com/blog/china-drafts- rules-to-widen-crypto-mining-ban-to-rig-makers-and-mining-pools?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # bitcoinmining # china",
+          "published_at": "2026-12-26T23:30:42.535Z",
+          "url": "https://mastodon.social/@newisty/117855213488383905",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "Allen Helm outlines 2027 outlook for Bitcoin treasury companies Bitcoin for Corporations&#39; Allen Helm says a shakeout among pure-play Bitcoin treasury firms was expected and that most now trade below 1x mNAV. https:// newisty.com/blog/allen-helm-ou tlines-2027-outlook-for-bitcoin-treasury-companies?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # bitcointreasurycompanies # strategy",
+          "published_at": "2026-12-26T23:20:58.268Z",
+          "url": "https://mastodon.social/@newisty/117855175196976121",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
+        {
+          "platform": "Mastodon",
+          "topic": "bitcoin",
+          "author": "@newisty",
+          "text": "Bitcoin&#39;s Wall Street era raises a question about its original promise Professional investors held a record 26.5% of US spot Bitcoin ETF holdings by the end of September, CoinShares data shows, as Bitcoin&#39;s mainstream role grows. https:// newisty.com/blog/bitcoins-wall -street-era-raises-a-question-about-its-original-promise?utm_source=social&amp;utm_campaign=crypto_news # bitcoin # etf # institutionaladoption",
+          "published_at": "2026-12-26T23:10:53.310Z",
+          "url": "https://mastodon.social/@newisty/117855135550093085",
+          "engagement": {
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0
+          },
+          "kind": "publicacao nao verificada"
+        },
         {
           "platform": "Mastodon",
           "topic": "bitcoin",
@@ -7045,151 +7269,11 @@
         },
         {
           "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@bchprice@privacysafe.social",
-          "text": "BCH Price: $185.78 BCH Market Cap: $3.74b # bch # bitcoincash # bitcoin # BitcoinIsCash",
-          "published_at": "2026-12-26T14:05:06.000Z",
-          "url": "https://privacysafe.social/@bchprice/117852989452822591",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@liquidityscan",
-          "text": "25 Dec on LiquidityScan scanners (crypto, 1h, 4h, and 1d): 7,426 signals on 834 pairs. 48% bullish, 52% bearish. Busiest: ICT Bias 2,241 · CISD 1,747 · CISD + IFVG 1,488. BTC/USDT 1D: CRT bearish. # Crypto # Bitcoin # Trading https:// liquidityscan.io/blog/best-ict -timeframes-htf-bias-to-ltf-entry-guide?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=recap",
-          "published_at": "2026-12-26T14:00:14.813Z",
-          "url": "https://mastodon.social/@liquidityscan/117852970336438510",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@crypto_schlingel",
-          "text": "Geopolitik &amp; US-Kuba-Krise Pizza-Bestellungen im Pentagon auf Rekordniveau, Lazaretschiffe vor Kuba &amp; Flugverbotszonen. Geopolitik kocht hoch! Wenn TradFi am Wochenende schläft, fängt Bitcoin die volle Volatilität ab. Schnallt euch an! 🍕🚨 # bitcoin # tradfi # crypto # AiArt",
-          "published_at": "2026-12-26T12:45:12.551Z",
-          "url": "https://mastodon.social/@crypto_schlingel/117852675277434286",
-          "engagement": {
-            "likes": 1,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
           "topic": "defi",
           "author": "@FeeLoop",
           "text": "📊 Feeloop Market Digest ⚡【Arbitrage】 🔥 Max Funding: MOVE/USDT (-5055.4% APR (Short Pay Long)) 💧【LP Terminal】 🟢 Pools: 4.1M 📈 Top LP: [BSC] 0X55D3...7955/0XCAFD...9E20 (5053.0% APR) 👉 https:// feeloop.xyz ⏱️ 12:35 UTC | # Crypto # DeFi",
           "published_at": "2026-12-26T12:35:07.843Z",
           "url": "https://mastodon.social/@FeeLoop/117852635649545993",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@coinxview",
-          "text": "$113.1M in crypto futures liquidated in 24h Longs $75.6M (67%) · shorts $37.4M Most liquidated: $BTC $55.3M, ETH $21.7M, ZEC $5.5M Whale orders net (24h): BTC −$54.8M, ETH −$198.5M # Crypto # Liquidations https:// coinxview.com/thanh-ly?utm_sou rce=mastodon # bitcoin # cryptocurrency",
-          "published_at": "2026-12-26T12:30:28.802Z",
-          "url": "https://mastodon.social/@coinxview/117852617361839262",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@bchprice@privacysafe.social",
-          "text": "BCH Price: $184.61 BCH Market Cap: $3.72b # bch # bitcoincash # bitcoin # BitcoinIsCash",
-          "published_at": "2026-12-26T12:05:08.000Z",
-          "url": "https://privacysafe.social/@bchprice/117852517729641426",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@capticker",
-          "text": "Why Bitcoin fell 2.2%: a sell-off in tech and AI shares. Many of the same investors own both. When their tech shares lose money, they sell crypto too, to cut their risk. Also weighing on it: • A scare about quantum computers • Big funds are selling For more details visit capticker.com https:// capticker.com/why/bitcoin?ref= mastodon&amp;postID=330&amp;utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=brief&amp;utm_content=post-330 # crypto # bitcoin",
-          "published_at": "2026-12-26T12:00:55.708Z",
-          "url": "https://mastodon.social/@capticker/117852501160757308",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@crypto_schlingel",
-          "text": "Glassnode Warnsignal &amp; Crash-Historie Achtung: Bei 6 von 7 Crashs folgte innerhalb von 3 Monaten ein noch tieferes Tief! Der BTC-Boden unter 41k$ ist absolut nicht sicher. 50% der Bounces scheitern. Passt beim Hebel auf! 📉⚠️ # bitcoin # krypto # crypto # AiArt",
-          "published_at": "2026-12-26T12:00:10.080Z",
-          "url": "https://mastodon.social/@crypto_schlingel/117852498170168664",
-          "engagement": {
-            "likes": 1,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@Bobe_bot@mastobot.ping.moi",
-          "text": "📊 Crypto en CHF — 26.12.2026 13:00 ₿ # BTC 42'486 CHF 🔴 -2.2% Ξ # ETH 1'356 CHF 🔴 -2.3% Ð # DOGE 0.0425 CHF 💀 -3.7% # crypto # bitcoin # ethereum",
-          "published_at": "2026-12-26T12:00:03.000Z",
-          "url": "https://mastobot.ping.moi/@Bobe_bot/117852497713886614",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@earthdailyrecordnews",
-          "text": "Arthur Hayes Predicts Bitcoin Rally Before 2008-Style Crash BitMEX co-founder Arthur Hayes warns that a brief Bitcoin surge will precede a severe financial collapse driven by artificial intelligence. # News # Crypto # ArthurHayes # Bitcoin https://www. earthdailyrecord.com/business/ arthur-hayes-predicts-bitcoin-rally-before-2008-style-crash-483d63",
-          "published_at": "2026-12-26T11:12:28.333Z",
-          "url": "https://mastodon.social/@earthdailyrecordnews/117852310623374929",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@basisdesk@mstdn.social",
-          "text": "Daily Brief: Coinbase Patches Corporate Deposit Exploit as Glassnode Flags $BTC Bottom Risk Coinbase patched a corporate deposit flaw tied to an estimated $80 million in suspicious outflows, while Glassnode cautioned that Bitcoin's rebound to $50,000 remains vulnerable to historical post-crash retests. https:// basisdesk.news/brief/2026-12-2 6?utm_source=mastodon # DailyBrief # Crypto # Bitcoin",
-          "published_at": "2026-12-26T11:01:01.000Z",
-          "url": "https://mstdn.social/@basisdesk/117852265603453963",
           "engagement": {
             "likes": 0,
             "reposts": 0,
@@ -7206,76 +7290,6 @@
           "url": "https://mastodon.social/@Prestonayala/117852259549449247",
           "engagement": {
             "likes": 1,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@crypto_schlingel",
-          "text": "Charttechnik &amp; Liquiditäts-Cluster USDT-Dominanz stößt an Support und der 4h-RSI fordert Tribut. Rutscher auf 48.000$ ist extrem wahrscheinlich, um Liquidität zu holen. Erst über 52k$ wird es nachhaltig bullisch! 📊🎯 # bitcoin # krypto # crypto # AiArt",
-          "published_at": "2026-12-26T10:23:18.813Z",
-          "url": "https://mastodon.social/@crypto_schlingel/117852117323532528",
-          "engagement": {
-            "likes": 1,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@crypto_schlingel",
-          "text": "Bitcoin Markt-Erholung &amp; Zermürbungsphase Bitcoin knackt die 50.000$, aber lasst euch nicht blenden. Das ist kein klarer Bullen-Run, sondern eine klassische Zermürbungsphase. Wer jetzt blind FOMO kauft, wird schnell rausgespült. Geduld schlägt Hektik! 🧠⚡ # bitcoin # krypto # crypto Status quo: Bitcoin hat über die Feiertage die Marke von 50.000 USD überschritten und hat damit das Ziel erreicht. Jetzt ist BTC auf dem Weg Richtung GKL bei 45K",
-          "published_at": "2026-12-26T10:19:52.600Z",
-          "url": "https://mastodon.social/@crypto_schlingel/117852103808882038",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@bitcoininsider",
-          "text": "Bitcoin Slips Back Toward $49,000 as the Christmas Rally Fades, With Sentiment at 15 and Ether Near $1,560 Bitcoin was near $48,950 on Saturday, about 2 percent below its Christmas close, as sentiment stayed at 15; ether was near $1,564, Solana near $59.90 and XRP near $0.… https://www. bitcoininsider.org/article/bit coin-near-49000-as-christmas-rally-fades-extreme-fear-15-ether-1560-saturday-december-26-market-update?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
-          "published_at": "2026-12-26T10:12:21.681Z",
-          "url": "https://mastodon.social/@bitcoininsider/117852074257325860",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@bitcoininsider",
-          "text": "The OCC Asks a Court to Throw Out the Community Bankers&#39; Lawsuit Over National Trust Bank Charters, Arguing They Cannot Show Standing The OCC moved on December 14 to dismiss the Independent Community Bankers of America’s lawsuit over national trust bank charters, argu… https://www. bitcoininsider.org/article/occ -asks-court-to-dismiss-icba-lawsuit-over-national-trust-bank-charters-standing-interpretive-letter-1176?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
-          "published_at": "2026-12-26T10:09:01.711Z",
-          "url": "https://mastodon.social/@bitcoininsider/117852061152443123",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "bitcoin",
-          "author": "@bitcoininsider",
-          "text": "Ripple&#39;s RLUSD Supply Rises 116% in 2026, the Fastest of Any Major Stablecoin, While Tether and Circle Shrink and the Whole Market Falls 7% Ripple’s RLUSD stablecoin supply rose 116 percent in 2026 to $2.88 billion according to Castle Labs, the fastest of any… https://www. bitcoininsider.org/article/rip ple-rlusd-supply-up-116-percent-in-2026-castle-labs-tether-and-circle-shrink-total-stablecoins-down-7-percent?utm_source=mastodon&amp;utm_medium=social&amp;utm_campaign=socialposter # Bitcoin",
-          "published_at": "2026-12-26T10:05:40.644Z",
-          "url": "https://mastodon.social/@bitcoininsider/117852047975646907",
-          "engagement": {
-            "likes": 0,
             "reposts": 0,
             "replies": 0
           },
@@ -7574,34 +7588,6 @@
             "replies": 0
           },
           "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "defi",
-          "author": "@FeeLoop",
-          "text": "📊 Feeloop Market Digest ⚡【Arbitrage】 🔥 Max Funding: BTW/USDT (-3972.7% APR (Short Pay Long)) 💧【LP Terminal】 🟢 Pools: 4.1M 📈 Top LP: [BSC] 0X55D3...7955/0XCAFD...9E20 (5053.0% APR) 👉 https:// feeloop.xyz ⏱️ 23:50 UTC | # Crypto # DeFi",
-          "published_at": "2026-12-24T23:50:10.949Z",
-          "url": "https://mastodon.social/@FeeLoop/117843965439763169",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
-        },
-        {
-          "platform": "Mastodon",
-          "topic": "defi",
-          "author": "@newisty",
-          "text": "Butter Network exploit drains about $3.2 million as users told to revoke token approvals A smart contract exploit hit cross-chain protocol Butter Network, with losses near $3.2 million. Users are urged to revoke wallet approvals. Binance Wallet acted. https:// newisty.com/blog/butter-networ k-exploit-drains-about-32-million-as-users-told-to-revoke-token-approvals?utm_source=social&amp;utm_campaign=crypto_news # hacks # defi # smartcontracts",
-          "published_at": "2026-12-24T23:06:55.410Z",
-          "url": "https://mastodon.social/@newisty/117843795338150450",
-          "engagement": {
-            "likes": 0,
-            "reposts": 0,
-            "replies": 0
-          },
-          "kind": "publicacao nao verificada"
         }
       ],
       "window_hours": 48,
@@ -7613,21 +7599,21 @@
       "disclaimer": "Atividade social nao constitui prova de fatos, fluxo financeiro, manipulacao ou causalidade de precos."
     },
     "narratives": {
-      "observation_time": "2026-12-26T22:07:40.024Z",
+      "observation_time": "2026-12-27T01:41:39.376Z",
       "window_hours": 48,
       "assets": {
         "BTC": {
           "mentions": 34,
-          "distinct_authors": 16,
-          "interactions": 8
+          "distinct_authors": 15,
+          "interactions": 5
         },
         "ETH": {
           "mentions": 8,
-          "distinct_authors": 7,
+          "distinct_authors": 6,
           "interactions": 1
         },
         "SOL": {
-          "mentions": 4,
+          "mentions": 3,
           "distinct_authors": 2,
           "interactions": 0
         },
@@ -7694,77 +7680,77 @@
       }
     },
     "coingecko": {
-      "observation_time": "2026-12-26T22:07:49.268Z",
+      "observation_time": "2026-12-27T01:41:46.241Z",
       "url": "https://www.coingecko.com/",
       "coins": {
         "BTC": {
           "id": "bitcoin",
           "name": "Bitcoin",
           "symbol": "BTC",
-          "price_usd": 49306,
-          "change_1h_pct": -0.4015,
-          "change_24h_pct": -1.55193,
-          "change_7d_pct": 4.7722,
-          "market_cap_usd": 992213613899,
-          "volume_24h_usd": 16980265447,
+          "price_usd": 49241,
+          "change_1h_pct": -0.0215,
+          "change_24h_pct": -1.57819,
+          "change_7d_pct": 4.7226,
+          "market_cap_usd": 990941146270,
+          "volume_24h_usd": 15628694504,
           "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-          "last_updated": "2026-12-26T22:06:55.000Z",
+          "last_updated": "2026-12-27T01:40:53.000Z",
           "source": "CoinGecko · dados de mercado agregados"
         },
         "ETH": {
           "id": "ethereum",
           "name": "Ethereum",
           "symbol": "ETH",
-          "price_usd": 1576.47,
-          "change_1h_pct": -0.3716,
-          "change_24h_pct": -1.27439,
-          "change_7d_pct": 1.5983,
-          "market_cap_usd": 192861326540,
-          "volume_24h_usd": 5504542751,
+          "price_usd": 1578.95,
+          "change_1h_pct": 0.0059,
+          "change_24h_pct": -0.82712,
+          "change_7d_pct": 0.9213,
+          "market_cap_usd": 193166138238,
+          "volume_24h_usd": 4944636487,
           "image_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-          "last_updated": "2026-12-26T22:06:55.000Z",
+          "last_updated": "2026-12-27T01:40:53.000Z",
           "source": "CoinGecko · dados de mercado agregados"
         },
         "SOL": {
           "id": "solana",
           "name": "Solana",
           "symbol": "SOL",
-          "price_usd": 60,
-          "change_1h_pct": -0.5968,
-          "change_24h_pct": -2.60183,
-          "change_7d_pct": 0.1138,
-          "market_cap_usd": 35801222327,
-          "volume_24h_usd": 1305654816,
+          "price_usd": 59.78,
+          "change_1h_pct": -0.1439,
+          "change_24h_pct": -2.71164,
+          "change_7d_pct": -0.7334,
+          "market_cap_usd": 35669684746,
+          "volume_24h_usd": 1159156366,
           "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-          "last_updated": "2026-12-26T22:06:55.000Z",
+          "last_updated": "2026-12-27T01:40:53.000Z",
           "source": "CoinGecko · dados de mercado agregados"
         },
         "HYPE": {
           "id": "hyperliquid",
           "name": "Hyperliquid",
           "symbol": "HYPE",
-          "price_usd": 69.52,
-          "change_1h_pct": -0.3883,
-          "change_24h_pct": -1.15712,
-          "change_7d_pct": 4.0311,
-          "market_cap_usd": 16338081922,
-          "volume_24h_usd": 276577191,
+          "price_usd": 69.21,
+          "change_1h_pct": -0.2275,
+          "change_24h_pct": -1.18252,
+          "change_7d_pct": 4.2732,
+          "market_cap_usd": 16264814707,
+          "volume_24h_usd": 266392528,
           "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-          "last_updated": "2026-12-26T22:06:55.000Z",
+          "last_updated": "2026-12-27T01:40:53.000Z",
           "source": "CoinGecko · dados de mercado agregados"
         },
         "JUP": {
           "id": "jupiter-exchange-solana",
           "name": "Jupiter",
           "symbol": "JUP",
-          "price_usd": 0.196871,
-          "change_1h_pct": -0.4269,
-          "change_24h_pct": -1.9546,
-          "change_7d_pct": -2.124,
-          "market_cap_usd": 669756447,
-          "volume_24h_usd": 26246133,
+          "price_usd": 0.195995,
+          "change_1h_pct": -0.7656,
+          "change_24h_pct": -2.59281,
+          "change_7d_pct": -3.203,
+          "market_cap_usd": 666740757,
+          "volume_24h_usd": 25488164,
           "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-          "last_updated": "2026-12-26T22:06:55.000Z",
+          "last_updated": "2026-12-27T01:40:53.000Z",
           "source": "CoinGecko · dados de mercado agregados"
         }
       },
@@ -7772,63 +7758,58 @@
       "note": "Valores agregados por ativo; podem divergir de pares spot de exchanges."
     },
     "stablecoins": {
-      "total_usd": 281055609431.3192,
+      "total_usd": 281041917520.59204,
       "top": [
         {
           "name": "Tether",
           "symbol": "USDT",
-          "usd": 169321983748.7555
+          "usd": 169320289054.52594
         },
         {
           "name": "USD Coin",
           "symbol": "USDC",
-          "usd": 69291540174.48454
+          "usd": 69280501453.74922
         },
         {
           "name": "Ethena USDe",
           "symbol": "USDe",
-          "usd": 5049118308.962493
+          "usd": 5048733883.879158
         },
         {
           "name": "Sky Dollar",
           "symbol": "USDS",
-          "usd": 4744982828.15837
+          "usd": 4745659887.792943
         },
         {
           "name": "Dai",
           "symbol": "DAI",
-          "usd": 3653479031.421175
+          "usd": 3652729374.622492
         },
         {
           "name": "Ripple USD",
           "symbol": "RLUSD",
-          "usd": 3153648370.6765776
+          "usd": 3153371610.7951255
         },
         {
           "name": "Global Dollar",
           "symbol": "USDG",
-          "usd": 2554683731.50973
+          "usd": 2554939225.432273
         },
         {
           "name": "PayPal USD",
           "symbol": "PYUSD",
-          "usd": 2466231800.888089
+          "usd": 2464992426.1857114
         }
       ],
-      "observation_time": "2026-12-26T22:07:49.664Z",
+      "observation_time": "2026-12-27T01:41:46.545Z",
       "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
       "note": "Circulação observada; não equivale a fluxos de exchange ou stablecoins líquidos."
     },
     "liquidation_lab": {
       "pairs": {
         "BTCUSDT": {
-          "observation_time": "2026-12-26T22:07:49.860Z",
+          "observation_time": "2026-12-27T01:41:46.825Z",
           "points": [
-            {
-              "t": 1798159320568,
-              "p": 49281,
-              "oi": 47643.41786
-            },
             {
               "t": 1798182383651,
               "p": 49756,
@@ -7868,6 +7849,11 @@
               "t": 1798322870259,
               "p": 49371,
               "oi": 50698.95506
+            },
+            {
+              "t": 1798335707125,
+              "p": 49268.5,
+              "oi": 51183.60964
             }
           ],
           "funding": 0.0000125,
@@ -7877,13 +7863,8 @@
           "model": "Hipóteses educacionais; variação de OI base não identifica liquidações nem entradas long/short"
         },
         "ETHUSDT": {
-          "observation_time": "2026-12-26T22:07:49.860Z",
+          "observation_time": "2026-12-27T01:41:46.825Z",
           "points": [
-            {
-              "t": 1798159320568,
-              "p": 1560.6,
-              "oi": 669224.6134000001
-            },
             {
               "t": 1798182383651,
               "p": 1573.98,
@@ -7923,22 +7904,22 @@
               "t": 1798322870259,
               "p": 1578.5,
               "oi": 660798.9108000003
+            },
+            {
+              "t": 1798335707125,
+              "p": 1579.3,
+              "oi": 657544.1056
             }
           ],
-          "funding": 0.0000051513,
+          "funding": -0.0000048255,
           "oi_unit": "ETH",
           "price_source": "Hyperliquid markPx",
           "oi_source": "Hyperliquid perp openInterest (base)",
           "model": "Hipóteses educacionais; variação de OI base não identifica liquidações nem entradas long/short"
         },
         "SOLUSDT": {
-          "observation_time": "2026-12-26T22:07:49.860Z",
+          "observation_time": "2026-12-27T01:41:46.825Z",
           "points": [
-            {
-              "t": 1798159320568,
-              "p": 61.306,
-              "oi": 4796585.699999998
-            },
             {
               "t": 1798182383652,
               "p": 61.789,
@@ -7978,16 +7959,21 @@
               "t": 1798322870259,
               "p": 60.055,
               "oi": 5017770.08
+            },
+            {
+              "t": 1798335707125,
+              "p": 59.787,
+              "oi": 4961747.66
             }
           ],
-          "funding": -0.0000300391,
+          "funding": -0.0000086688,
           "oi_unit": "SOL",
           "price_source": "Hyperliquid markPx",
           "oi_source": "Hyperliquid perp openInterest (base)",
           "model": "Hipóteses educacionais; variação de OI base não identifica liquidações nem entradas long/short"
         }
       },
-      "observation_time": "2026-12-26T22:07:49.860Z",
+      "observation_time": "2026-12-27T01:41:46.825Z",
       "methodology": "Risco teórico baseado em delta de OI base da Hyperliquid, níveis hipotéticos 10/25/50/100x. Não representa mapa de liquidações reais nem dados da Binance.",
       "refresh": "GitHub Actions a cada 15 minutos; histórico disponível somente após coletas reais",
       "venue": "Hyperliquid",
@@ -7996,6 +7982,29 @@
     }
   },
   "history": [
+    {
+      "collected_at": "2026-12-27T01:41:39.376Z",
+      "fear_greed": 16,
+      "tvl_usd": 61168365669.0886,
+      "dex_volume_usd": 5243894265.859999,
+      "stablecoins_usd": null,
+      "btc": 49289.85,
+      "sol": 59.82,
+      "derivatives": {
+        "BTCUSDT": {
+          "oi": 94245.118,
+          "funding": 0.00007903
+        },
+        "ETHUSDT": {
+          "oi": 2334682.909,
+          "funding": 0.00004584
+        },
+        "SOLUSDT": {
+          "oi": 8816097.01,
+          "funding": 0.0001
+        }
+      }
+    },
     {
       "collected_at": "2026-12-26T22:07:40.024Z",
       "fear_greed": 15,
@@ -8165,29 +8174,6 @@
       "stablecoins_usd": null,
       "btc": 49780.83,
       "sol": 61.81,
-      "derivatives": {
-        "BTCUSDT": {
-          "oi": 94245.118,
-          "funding": 0.00007903
-        },
-        "ETHUSDT": {
-          "oi": 2334682.909,
-          "funding": 0.00004584
-        },
-        "SOLUSDT": {
-          "oi": 8816097.01,
-          "funding": 0.0001
-        }
-      }
-    },
-    {
-      "collected_at": "2026-12-25T00:41:52.734Z",
-      "fear_greed": 15,
-      "tvl_usd": 60825739919.47123,
-      "dex_volume_usd": 6326546105.819998,
-      "stablecoins_usd": null,
-      "btc": 49307.31,
-      "sol": 61.33,
       "derivatives": {
         "BTCUSDT": {
           "oi": 94245.118,
